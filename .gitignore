@@ -1,0 +1,13 @@
+build/
+src/catalog_data.h
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+*.tmp
+*.new
+.vs/
+__pycache__/
+*.pyc

@@ -1,0 +1,3457 @@
+{
+  "meta": {
+    "name": "Rex 简体中文语言包",
+    "locale": "zh-CN",
+    "version": "1.0.0",
+    "target": "Rex Windows Client (version-adaptive)"
+  },
+  "categories": {
+    "App": "应用",
+    "Window": "窗口",
+    "Session": "会话",
+    "Host": "主机",
+    "Tab": "标签页",
+    "Pane": "窗格",
+    "Find": "查找",
+    "View": "视图",
+    "Keys": "按键"
+  },
+  "exact": {
+    " · Esc to exit": " · 按 Esc 退出",
+    " · Esc: Exit": " · Esc：退出",
+    " — Active": " — 活动",
+    "1 GUI Override": "1 项界面覆盖",
+    "1 byte": "1 字节",
+    "1 connection": "1 个连接",
+    "1 day": "1 天",
+    "1 day ago": "1 天前",
+    "1 hour": "1 小时",
+    "1 hour ago": "1 小时前",
+    "1 match": "1 个匹配",
+    "1 minute": "1 分钟",
+    "1 minute ago": "1 分钟前",
+    "1 month ago": "1 个月前",
+    "1 other program": "另外 1 个程序",
+    "1 other session": "另外 1 个会话",
+    "1 pane": "1 个窗格",
+    "1 result": "1 条结果",
+    "1 second": "1 秒",
+    "1 second ago": "1 秒前",
+    "1 session": "1 个会话",
+    "1 tab": "1 个标签页",
+    "1 week ago": "1 周前",
+    "1 year ago": "1 年前",
+    "10s": "10 秒",
+    "15s": "15 秒",
+    "1m": "1 分钟",
+    "1m 30": "1 分 30 秒",
+    "1m 30s": "1 分 30 秒",
+    "1s": "1 秒",
+    "20s": "20 秒",
+    "2m": "2 分钟",
+    "2s": "2 秒",
+    "30s": "30 秒",
+    "3m": "3 分钟",
+    "3s": "3 秒",
+    "45s": "45 秒",
+    "4m": "4 分钟",
+    "5m": "5 分钟",
+    "5s": "5 秒",
+    "A downloaded server is running": "正在运行已下载的服务端",
+    "A few keys worth knowing, from your keymap.": "以下几个来自当前键位映射的常用快捷键值得了解。",
+    "A newer version of the Rex server is required to use this feature.": "需要更新版本的 Rex 服务端才能使用此功能。",
+    "A program": "某个程序",
+    "A tab in its own window can't move to another session": "独占窗口的标签页无法移动到其他会话",
+    "A theme with this name already exists.": "已存在同名主题。",
+    "ADMIN": "管理员",
+    "ANSI COLORS": "ANSI 颜色",
+    "About": "关于",
+    "About Rex": "关于 Rex",
+    "About Show": "关于 Rex",
+    "Above": "上方",
+    "Accent": "强调色",
+    "Accent Color (Dark Mode)": "强调色（深色模式）",
+    "Accent Color (Light Mode)": "强调色（浅色模式）",
+    "Accept": "接受",
+    "Access Rex securely from your other devices.": "从其他设备安全访问 Rex。",
+    "Acrylic": "亚克力 (Acrylic)",
+    "Actions": "动作",
+    "Active": "活动",
+    "Active Pane": "当前窗格",
+    "Active Panes": "活动窗格",
+    "Active Tabs": "活动标签页",
+    "Activity": "活动",
+    "Activity Show": "查看活动",
+    "Activity Toggle": "切换活动面板",
+    "Actual Size": "实际大小",
+    "Adaptive Color Palette": "自适应配色方案",
+    "Adaptive Color Palette Toggle": "切换自适应配色方案",
+    "Adaptive Color Palette: Off": "自适应配色方案：关",
+    "Adaptive Color Palette: On": "自适应配色方案：开",
+    "Add": "添加",
+    "Add \"Open in Rex\" to system menu": "在系统右键菜单中添加“在 Rex 中打开”",
+    "Add Desktop shortcut": "创建桌面快捷方式",
+    "Add Key to ssh-agent?": "将密钥添加到 ssh-agent？",
+    "Add Remote Host…": "添加远程主机…",
+    "Add Shell": "添加 Shell",
+    "Add Shell...": "添加 Shell…",
+    "Add Shortcut": "添加快捷键",
+    "Add a Remote Host": "添加远程主机",
+    "Add a name and a command first": "请先填写名称和命令",
+    "Add or remove space between terminal lines. 1 is the font's natural line height.": "增大或减小终端行间距，1 表示字体的默认自然行高。",
+    "Add to Agent": "添加到代理",
+    "Add to PATH": "添加到 PATH 环境变量",
+    "Add to Start Menu": "添加到开始菜单",
+    "Adjust palette colors for readability.": "自动微调配色方案中的颜色以提升可读性。",
+    "Adjust the colors until they are readable": "调整颜色直至清晰易读",
+    "Advanced": "高级",
+    "After the first key of a sequence such as Ctrl+B C, show the keys that can come next. Sequences keep working when this is off, and modes still show their keys.": "按下组合序列的首个按键（如 Ctrl+B）后，提示后续可用按键。关闭后快捷键序列仍正常生效，模式切换也会继续显示按键提示。",
+    "Agents Setup": "为智能体安装 Rex 技能",
+    "Align Self X": "自身水平对齐",
+    "Align Self Y": "自身垂直对齐",
+    "Align X": "水平对齐",
+    "Align Y": "垂直对齐",
+    "All": "全部",
+    "All Files (*.*)": "所有文件 (*.*)",
+    "All shortcuts are already the defaults": "所有快捷键均已是默认设置",
+    "Allow": "允许",
+    "Already checking for updates": "正在检查更新中",
+    "Already using the Rex server on this computer": "已在使用本机 Rex 服务端",
+    "Also listen on port 7297 on every network this computer is on, with no sign-in. Anyone who can reach this computer, such as others on the same Wi-Fi, gets full access to run programs as you. Takes effect after restarting the Rex server.": "同时在本机所有网络接口的 7297 端口上监听且无需登录。任何能访问此电脑的人（例如同一 Wi-Fi 下的用户）都将获得以你的身份运行程序的完全权限。重启 Rex 服务端后生效。",
+    "Always": "始终",
+    "Always Allow": "始终允许",
+    "Always Show": "始终显示",
+    "Always show the toolbar, hide it until the mouse reaches its edge of the window, or keep it hidden until Reveal Toolbar. Only applies when tabs are above or below the terminal.": "始终显示工具栏、仅当鼠标移至窗口边缘时显示，或保持隐藏直到执行“显示工具栏”。仅在标签栏位于终端上方或下方时生效。",
+    "Always shows a header with the title and buttons above each pane. Show on Hover shows the title and buttons over the terminal while the mouse is over where they appear. Hidden shows neither.": "“始终显示”会在每个窗格上方固定显示标题和按钮；“悬停时显示”仅在鼠标移至对应区域时浮现；“隐藏”则两者都不显示。",
+    "An update is available": "有可用更新",
+    "Animate Active Pane Highlight": "当前窗格高亮动画",
+    "Animate a trail behind the cursor in text inputs when it moves.": "在文本输入框中移动光标时显示拖影动画。",
+    "Animate scrolling in the terminal.": "为终端滚动启用平滑过渡动画。",
+    "Animation": "动画",
+    "Animation Speed Multiplier": "动画速度倍率",
+    "Answer": "回复",
+    "Answer it in the pane on the right.": "请在右侧窗格中回复。",
+    "App": "应用",
+    "App Show Folder": "打开 Rex 程序文件夹",
+    "Appearance": "外观",
+    "Apply": "应用",
+    "Apply Theme": "应用主题",
+    "Applying...": "应用中…",
+    "Applying…": "应用中…",
+    "Approve Rex in the Tailscale admin console to finish setup": "请在 Tailscale 管理控制台中批准 Rex 以完成设置",
+    "Approve this device in Tailscale…": "在 Tailscale 中批准此设备…",
+    "Approve this device in the Tailscale admin console.": "请在 Tailscale 管理控制台中批准此设备。",
+    "April": "四月",
+    "Architecture": "系统架构",
+    "Are you sure? All running programs will be killed.": "确定继续吗？所有正在运行的程序都将被终止。",
+    "Ask before pasting text that could run commands, such as multiple lines into a program that doesn't use bracketed paste.": "粘贴可能直接执行命令的文本前进行确认（例如向不支持括号粘贴模式的程序粘贴多行内容）。",
+    "Assign": "分配",
+    "Attach Files": "添加附件",
+    "Attention": "提示",
+    "August": "八月",
+    "Auto": "自动",
+    "Autobalance Splits": "自动均衡拆分",
+    "Autobalance Splits evened out the new split. Turn it off in Settings to keep the ratio": "“自动均衡拆分”已均分新分屏。若需保持原比例，请在设置中关闭此项。",
+    "Automatic": "自动",
+    "Automatically Check for Updates": "自动检查更新",
+    "Automatically Install Updates": "自动安装更新",
+    "BETA": "测试版",
+    "BUNDLED": "内置版",
+    "Back": "返回",
+    "Background": "背景",
+    "Background Opacity": "背景不透明度",
+    "Balance Splits": "均衡所有分屏",
+    "Below": "下方",
+    "Black": "黑色",
+    "Blaze": "烈焰",
+    "Blaze No Trail": "无尾烈焰",
+    "Blaze Tapered": "锥形烈焰",
+    "Bleeding edge. A new build of every change, so expect some instability.": "前沿构建，每次改动都会生成新版本，可能存在不稳定。",
+    "Bleeding edge. Every commit that passes CI, so expect some instability.": "前沿构建，每次通过 CI 的提交都会发布，可能存在不稳定。",
+    "Blend ClearType text in the shader instead of re-rendering glyphs when colors change.": "在着色器中混合 ClearType 文本，避免颜色变化时重新栅格化字形。",
+    "Blink cursor": "光标闪烁",
+    "Blink interval": "闪烁间隔",
+    "Blink speed": "闪烁速度",
+    "Blink the terminal cursor.": "让终端光标闪烁。",
+    "Block": "方块",
+    "Blocked": "等待输入",
+    "Blue": "蓝色",
+    "Blur the background behind the command palette.": "对命令面板后方的背景应用模糊效果。",
+    "Body": "正文",
+    "Bold Only": "仅粗体",
+    "Boomer Mode": "经典滚动条",
+    "Border Color": "边框颜色",
+    "Border Radius": "边框圆角",
+    "Border Width": "边框宽度",
+    "Both": "全部启用",
+    "Bottom": "底部",
+    "Bottom Left": "左下角",
+    "Bottom Right": "右下角",
+    "Bright": "高亮",
+    "Bring All to Front": "前置全部窗口",
+    "Broken pipe": "管道已断开",
+    "Browse...": "浏览…",
+    "Browse…": "浏览…",
+    "Build": "构建号",
+    "Build:": "构建：",
+    "Built": "构建时间",
+    "Built on": "构建于",
+    "Built-in": "内置",
+    "Bundled": "内置版",
+    "Bundled Server": "内置服务端",
+    "Bundled with Rex.": "随 Rex 自带。",
+    "Bundled:": "内置版：",
+    "Bundled: The server that comes with Rex. Snapshot: Bleeding edge. A new build of every change, so expect some instability. Preview: Tagged builds for testers. Stable: Releases for everyone. Not available yet.": "内置版：随 Rex 自带的服务端。快照版：前沿构建，每次改动都会生成新版本，可能存在不稳定。预览版：面向测试人员的标记版本。稳定版：面向所有用户的正式版本（暂未发布）。",
+    "CONNECTING": "连接中",
+    "COPY": "复制模式",
+    "COPY MODE": "复制模式",
+    "Can't float the only pane in a tab": "无法浮动标签页中唯一的窗格",
+    "Cancel": "取消",
+    "Cancel All": "全部取消",
+    "Cancel Migration": "取消迁移",
+    "Canceled": "已取消",
+    "Caret": "竖线",
+    "Case Sensitive": "区分大小写",
+    "Center": "居中",
+    "Change Session…": "切换会话…",
+    "Change Theme...": "切换主题…",
+    "Change how windows, tabs and panes look and how Rex works.": "自定义窗口、标签页与窗格的外观及 Rex 的交互行为。",
+    "Change the keyboard shortcuts in the app.": "自定义应用内的键盘快捷键。",
+    "Changes how heavy text looks, in the terminal and the interface. The default is 1.8.": "调整终端与界面文字的渲染粗细感，默认值为 1.8。",
+    "Channel:": "通道：",
+    "Character spacing": "字符间距",
+    "Check Now": "立即检查",
+    "Check every partial frame against a full redraw and log any differences, when tiled rendering is on. Slow.": "启用分块渲染时，将每一帧局部重绘与完整重绘进行比对并记录差异（性能开销较大）。",
+    "Check for Update": "检查更新",
+    "Check for Updates": "检查更新",
+    "Check for Updates...": "检查更新…",
+    "Check for Updates…": "检查更新…",
+    "Check for updates daily, or hourly on Snapshot.": "每天检查一次更新；使用快照版通道时每小时检查一次。",
+    "Check the host's key in your known_hosts file, then retry.": "请检查 known_hosts 文件中的主机密钥，然后重试。",
+    "Check the host’s key in your known_hosts file, then retry.": "请检查 known_hosts 文件中的主机密钥，然后重试。",
+    "Checking for Updates...": "正在检查更新…",
+    "Checking for a server…": "正在检查服务端…",
+    "Checking for updates...": "正在检查更新…",
+    "Choose Default Folder": "选择默认文件夹",
+    "Choose Default Folder...": "选择默认文件夹…",
+    "Choose Folder...": "选择文件夹…",
+    "Choose Install Location": "选择安装位置",
+    "Choose Install Location...": "选择安装位置…",
+    "Choose a Ghostty Theme": "选择 Ghostty 主题文件",
+    "Choose a color scheme, preferred tab layout and theme.": "选择配色方案、偏好的标签栏布局与主题。",
+    "Choose a different image": "选择其他图片",
+    "Choose a hostname, optional tags, and a control server for this computer.": "为此计算机设置主机名、可选标签及控制服务器。",
+    "Choose an Image for a New Custom Theme": "选择用于创建自定义主题的图片",
+    "Choose the terminal's font and cursor, and how scrolling and selection work.": "配置终端字体、光标样式以及滚动与文本选择行为。",
+    "Choose the theme and color palette used in your terminals.": "选择终端及界面使用的外观主题与配色方案。",
+    "Choose what new tabs open, and customize shells in the new tab menus and the command palette.": "设置新建标签页默认启动的程序，并自定义菜单与命令面板中的 Shell 列表。",
+    "Choose which sounds play when a program in another tab changes status.": "选择后台标签页中程序状态变化时播放的提示音。",
+    "Choose your agent to find and migrate your config to Rex.": "选择一个智能体来查找并将你的配置迁移至 Rex。",
+    "Choose...": "选择…",
+    "Choose…": "选择…",
+    "Clear": "清除",
+    "Clear All": "全部清除",
+    "Clear Search": "清除搜索",
+    "Clear Shortcut": "清除快捷键",
+    "Clear Terminal": "清空终端",
+    "Clear finished uploads": "清除已完成的上传",
+    "Clear search": "清除搜索",
+    "ClearType contrast": "ClearType 对比度",
+    "ClearType coverage shader": "ClearType 覆盖着色器",
+    "ClearType gamma": "ClearType 伽马值",
+    "Client": "客户端",
+    "Client Info": "客户端信息",
+    "Client Mode Enter": "进入模式",
+    "Client Mode Exit": "退出模式",
+    "Client Mode Exit All": "退出所有模式",
+    "Client:": "客户端：",
+    "Client: Label": "客户端：名称标签",
+    "Client: Remote Control": "客户端：远程控制",
+    "Close": "关闭",
+    "Close Other Panes": "关闭其他窗格",
+    "Close Other Sessions": "关闭其他会话",
+    "Close Other Sessions?": "确定关闭其他会话？",
+    "Close Other Tabs": "关闭其他标签页",
+    "Close Pane": "关闭窗格",
+    "Close Pane?": "确定关闭窗格？",
+    "Close Port Forward...": "关闭端口转发…",
+    "Close Session": "关闭会话",
+    "Close Tab": "关闭标签页",
+    "Close Tab?": "确定关闭标签页？",
+    "Close Window": "关闭窗口",
+    "Close Window?": "确定关闭窗口？",
+    "Close port forward...": "关闭端口转发…",
+    "Closes the focused pane, else the selected tab, else the window.": "关闭当前聚焦的窗格；若无则关闭当前标签页，否则关闭窗口。",
+    "Cloud": "云端",
+    "Collapse All": "全部折叠",
+    "Collapse Host": "折叠主机",
+    "Collapse Other Sessions": "折叠其他会话",
+    "Collapse Session": "折叠会话",
+    "Collapse the tab bar while the window has a single tab. Only applies when tabs are above or below the terminal.": "窗口中只有一个标签页时自动收起标签栏。仅在标签栏位于终端上方或下方时生效。",
+    "Color palette for the terminal in dark mode.": "深色模式下终端使用的配色方案。",
+    "Color palette for the terminal in light mode.": "浅色模式下终端使用的配色方案。",
+    "Color scheme": "配色方案",
+    "Colors": "颜色",
+    "Colors for shell icons. Use theme draws them in the terminal's colors, and Use theme accent in the accent color.": "设置 Shell 图标的配色方式。“跟随主题”使用终端配色，“跟随主题强调色”使用当前强调色。",
+    "Comet": "彗星",
+    "Comfortable": "舒适",
+    "Comfortable adds rounded corners and space around panes. Compact puts panes edge to edge.": "“舒适”模式为窗格添加圆角和间距；“紧凑”模式让窗格紧贴排列。",
+    "Command": "命令",
+    "Command Palette": "命令面板",
+    "Command Palette Toggle": "切换命令面板",
+    "Command Palette...": "命令面板…",
+    "Command Palette…": "命令面板…",
+    "Command Prompt": "命令提示符",
+    "Command Prompt (Admin)": "命令提示符（管理员）",
+    "Command palette": "命令面板",
+    "Command that opens source code from the dev tools, such as subl or code -g. {file} and {line} are replaced with the file and line, otherwise file:line is added to the end. Empty opens the file with its default app.": "从开发者工具打开源码时使用的命令（如 subl 或 code -g）。支持用 {file} 和 {line} 占位，否则会在末尾自动追加 file:line。留空则使用系统默认应用打开。",
+    "Commands": "命令",
+    "Commit": "提交",
+    "Commit:": "提交：",
+    "Compact": "紧凑",
+    "Compact:": "紧凑：",
+    "Compose Input": "撰写输入",
+    "Compose Input...": "撰写输入…",
+    "Compose Input…": "撰写输入…",
+    "Composer": "输入撰写器",
+    "Composer Attach": "添加附件",
+    "Composer Open": "撰写输入",
+    "Config": "配置",
+    "Config Copy Path": "复制配置文件路径",
+    "Config Edit": "编辑配置文件",
+    "Config Format": "格式化配置文件",
+    "Config Reload": "重新加载配置",
+    "Config Remove Unknown Keys": "移除配置文件中的未知键",
+    "Config Show Folder": "打开配置文件夹",
+    "Config reloaded": "配置已重新加载",
+    "Configuration": "配置",
+    "Confirm": "确认",
+    "Confirm before closing a tab or pane that is running a program, such as vim or ssh.": "关闭正在运行程序（如 vim 或 ssh）的标签页或窗格前弹出确认提示。",
+    "Conflict": "冲突",
+    "Connect": "连接",
+    "Connect Anyway": "仍然连接",
+    "Connect Host…": "连接主机…",
+    "Connect Rex to the internet so you can reach this computer from other devices.": "将 Rex 接入网络，以便从其他设备访问此计算机。",
+    "Connect through this server's Tailscale": "通过此服务端的 Tailscale 连接",
+    "Connect through this server’s Tailscale": "通过此服务端的 Tailscale 连接",
+    "Connect to your local Rex server over your Tailnet.": "通过你的 Tailnet 连接到本机 Rex 服务端。",
+    "Connected": "已连接",
+    "Connected to the Rex server on this computer": "已连接到本机 Rex 服务端",
+    "Connecting": "正在连接",
+    "Connecting…": "正在连接…",
+    "Connection": "连接",
+    "Continue": "继续",
+    "Continue in your browser.": "请在浏览器中继续操作。",
+    "Continue your sessions on your iPhone or iPad.": "在你的 iPhone 或 iPad 上无缝继续会话。",
+    "Control Server": "控制服务器",
+    "Copied": "已复制",
+    "Copied debug info": "已复制调试信息",
+    "Copied shortcuts as Lua": "已将快捷键复制为 Lua",
+    "Copied to clipboard": "已复制到剪贴板",
+    "Copied version info": "已复制版本信息",
+    "Copies a report of the app, system, server, and host state to the clipboard.": "将应用、系统、服务端及主机状态报告复制到剪贴板。",
+    "Copies the app and server versions to the clipboard.": "将客户端与服务端版本号复制到剪贴板。",
+    "Copies the focused pane's block ID to the clipboard.": "将当前聚焦窗格的块 ID 复制到剪贴板。",
+    "Copies the shortcuts you changed in config.ini as rex.bind lines for init.lua.": "将在 config.ini 中修改过的快捷键以 rex.bind 语句形式复制，便于粘贴至 init.lua。",
+    "Copy": "复制",
+    "Copy Code": "复制代码",
+    "Copy Config File Path": "复制配置文件路径",
+    "Copy Config File Path: config.ini": "复制配置文件路径：config.ini",
+    "Copy Config File Path: init.lua": "复制配置文件路径：init.lua",
+    "Copy Debug Info": "复制调试信息",
+    "Copy Hex": "复制十六进制色值",
+    "Copy Link": "复制链接",
+    "Copy Mode Copy To Line End": "复制模式：复制到行尾",
+    "Copy Mode Count": "输入复制模式重复次数",
+    "Copy Mode Enter": "进入复制模式",
+    "Copy Mode Exit": "退出复制模式",
+    "Copy Mode Find": "在复制模式中查找字符",
+    "Copy Mode Find Again": "重复复制模式字符查找",
+    "Copy Mode Move": "移动复制模式光标",
+    "Copy Mode Search": "在复制模式中搜索",
+    "Copy Mode Search Again": "重复复制模式搜索",
+    "Copy Mode Select": "在复制模式中选择",
+    "Copy Mode Swap Ends": "交换复制模式选区端点",
+    "Copy Mode Yank": "复制模式：复制选区",
+    "Copy Pane ID": "复制窗格 ID",
+    "Copy Path": "复制路径",
+    "Copy Prompt": "复制提示词",
+    "Copy Relative Path": "复制相对路径",
+    "Copy Selection": "复制选中内容",
+    "Copy Shortcuts as Lua": "将快捷键复制为 Lua",
+    "Copy URL": "复制链接",
+    "Copy Version Info": "复制版本信息",
+    "Copy as Markdown": "复制为 Markdown",
+    "Copy from Terminal": "从终端复制",
+    "Copy mode": "复制模式",
+    "Copy on selection": "选中即复制",
+    "Copy text to the clipboard when you select it.": "选中文本后自动复制到剪贴板。",
+    "Copy the configuration file's path, copy the shortcuts changed here as Lua, or reset them all.": "复制配置文件路径、将此处修改的快捷键导出为 Lua 代码，或全部恢复默认。",
+    "Corner radius of the scrollbar in pixels.": "滚动条的圆角半径（像素）。",
+    "Could not change whether Rex starts at login": "无法更改 Rex 开机自启设置",
+    "Could not check for a server": "无法检查服务端版本",
+    "Could not connect to the Rex server. Reconnecting...": "无法连接到 Rex 服务端，正在重连…",
+    "Could not copy to the clipboard": "无法复制到剪贴板",
+    "Could not delete the theme": "无法删除该主题",
+    "Could not find any colors in that image": "无法从该图片中提取任何颜色",
+    "Could not find the config file": "找不到配置文件",
+    "Could not find the config folder": "找不到配置文件夹",
+    "Could not find the current folder": "找不到当前文件夹",
+    "Could not open the app folder": "无法打开应用文件夹",
+    "Could not open the config file": "无法打开配置文件",
+    "Could not open the config folder": "无法打开配置文件夹",
+    "Could not reach this computer's Rex server.": "无法连接到本机 Rex 服务端。",
+    "Could not read that image": "无法读取该图片",
+    "Could not read the config file": "无法读取配置文件",
+    "Could not register the Toggle Visibility shortcut. Another app may be using it.": "无法注册“显示/隐藏窗口”快捷键，可能已被其他应用占用。",
+    "Could not remove the host": "无法移除该主机",
+    "Could not remove the shell": "无法移除该 Shell",
+    "Could not save favorites to the config file": "无法将收藏夹保存到配置文件",
+    "Could not save the config file": "无法保存配置文件",
+    "Could not save the host.": "无法保存该主机。",
+    "Could not save the setting to the config file": "无法将该设置保存到配置文件",
+    "Could not save the shell": "无法保存该 Shell",
+    "Could not save the shortcut to the config file": "无法将快捷键保存到配置文件",
+    "Could not save the theme": "无法保存该主题",
+    "Could not start Rex as administrator": "无法以管理员身份启动 Rex",
+    "Couldn't Serve over Tailscale": "无法通过 Tailscale 提供服务",
+    "Couldn't add Rex to the PATH": "无法将 Rex 添加到 PATH",
+    "Couldn't add Rex to the Start menu": "无法将 Rex 添加到开始菜单",
+    "Couldn't add a desktop shortcut": "无法创建桌面快捷方式",
+    "Couldn't add the rex command to the PATH": "无法将 rex 命令添加到 PATH",
+    "Couldn't back up init.lua, so the agent didn't start": "无法备份 init.lua，智能体未启动",
+    "Couldn't close the session": "无法关闭会话",
+    "Couldn't close the tab": "无法关闭标签页",
+    "Couldn't connect": "连接失败",
+    "Couldn't connect to ssh://user@192.168.1.2: rex wasn't found on the remote host. Install Rex there, or make sure the directory that contains it is on the PATH for non-interactive SSH sessions (for example ~/.local/bin in ~/.profile or ~/.bashrc), then try again.": "无法连接到 ssh://user@192.168.1.2：远程主机上未找到 rex。请在该主机安装 Rex，或确保其所在目录位于非交互式 SSH 会话的 PATH 中（例如在 ~/.profile 或 ~/.bashrc 中添加 ~/.local/bin），然后重试。",
+    "Couldn't create a folder for the download.": "无法为下载创建文件夹。",
+    "Couldn't encode the download request.": "无法编码下载请求。",
+    "Couldn't encode the upload request.": "无法编码上传请求。",
+    "Couldn't find a folder to save the update in": "找不到用于保存更新的文件夹",
+    "Couldn't find a temporary folder": "找不到临时文件夹",
+    "Couldn't find init.lua because the Rex server hasn't said where it is yet": "找不到 init.lua，Rex 服务端尚未返回其路径",
+    "Couldn't find that tab. It may have been closed.": "找不到该标签页，它可能已被关闭。",
+    "Couldn't find where Rex is installed": "找不到 Rex 的安装位置",
+    "Couldn't find where to install Rex": "找不到可用的安装位置",
+    "Couldn't load files": "无法加载文件",
+    "Couldn't move the session": "无法移动会话",
+    "Couldn't move the tab": "无法移动标签页",
+    "Couldn't put init.lua back as it was": "无法还原 init.lua",
+    "Couldn't reach the Rex server. Try again.": "无法连接到 Rex 服务端，请重试。",
+    "Couldn't read the list of updates": "无法读取更新列表",
+    "Couldn't register Rex with Windows": "无法向 Windows 注册 Rex",
+    "Couldn't rename the session": "无法重命名会话",
+    "Couldn't rename the tab": "无法重命名标签页",
+    "Couldn't run rex skill setup.": "无法运行 rex skill setup。",
+    "Couldn't run rex skill status.": "无法运行 rex skill status。",
+    "Couldn't set Rex to start at login": "无法设置 Rex 开机自启",
+    "Couldn't start Rex as administrator": "无法以管理员身份启动 Rex",
+    "Couldn't undo the close.": "无法撤销关闭。",
+    "Couldn’t create a folder for the download.": "无法为下载创建文件夹。",
+    "Couldn’t download: Rex can’t find your Downloads folder.": "无法下载：Rex 找不到你的“下载”文件夹。",
+    "Couldn’t import theme. The theme file could not be read.": "无法导入主题：无法读取该主题文件。",
+    "Crash Dummy": "模拟崩溃",
+    "Create & Apply": "创建并应用",
+    "Create the Direct3D 11 device with its debug layer, which reports API misuse to the debugger output. Needs the Windows Graphics Tools feature. Takes effect after restarting Rex.": "创建启用调试层的 Direct3D 11 设备，将 API 误用信息输出至调试器。需要安装 Windows 图形工具可选功能，重启 Rex 后生效。",
+    "Ctrl+scroll changes font size": "Ctrl + 滚轮缩放字号",
+    "Current": "当前",
+    "Current Version": "当前版本",
+    "Cursor": "光标",
+    "Cursor Text": "光标文本",
+    "Cursor shader": "光标特效",
+    "Cursor style": "光标样式",
+    "Custom": "自定义",
+    "Custom Command…": "自定义命令…",
+    "Custom Theme Delete": "删除自定义主题",
+    "Custom Theme Duplicate": "复制自定义主题",
+    "Custom Theme Edit": "编辑自定义主题",
+    "Custom Theme New": "新建自定义主题",
+    "Custom Themes Reset": "重置所有自定义主题",
+    "Customize Theme": "自定义主题",
+    "Customize the look and feel of Rex": "自定义 Rex 的外观与体验",
+    "Cut": "剪切",
+    "Cyan": "青色",
+    "DEV": "开发",
+    "DNS name": "DNS 名称",
+    "Dangerously Allow Anonymous Connections": "允许匿名连接（高风险）",
+    "Dark": "深色",
+    "Dark Mode": "深色模式",
+    "Dark Mode Palettes": "深色模式配色方案",
+    "Dark Theme Color Palette": "深色主题配色方案",
+    "Debug Copy": "复制调试信息",
+    "Debug UI State": "导出 UI 状态",
+    "Debug UI Tree": "导出 UI 树",
+    "December": "十二月",
+    "Decrease Font Size": "减小字号",
+    "Default": "默认",
+    "Default Dark": "默认深色",
+    "Default Hardware Adapter": "默认硬件适配器",
+    "Default Light": "默认浅色",
+    "Default folder": "默认文件夹",
+    "Default puts the tabs in the titlebar. Expanded gives the titlebar its own row above the tabs. Compact uses a shorter tab bar.": "“默认”将标签页嵌入标题栏；“展开”让标题栏独占标签栏上方一行；“紧凑”使用更低矮的标签栏。",
+    "Default:": "默认：",
+    "Delete": "删除",
+    "Delete All": "全部删除",
+    "Delete Theme…": "删除主题…",
+    "Deletes every custom theme and returns to the default themes.": "删除所有自定义主题并恢复为默认主题。",
+    "Deny": "拒绝",
+    "Deselect": "取消选择",
+    "Desktop": "桌面",
+    "Details": "详情",
+    "Developer": "开发者",
+    "Developer Mode": "开发者模式",
+    "Developer Tools": "开发者工具",
+    "Developer mode": "开发者模式",
+    "Developer options for working on Rex.": "用于调试与开发 Rex 的高级选项。",
+    "Device name": "设备名称",
+    "Devices": "设备",
+    "Direction": "方向",
+    "Disable All Sounds": "禁用所有提示音",
+    "Disable Animations": "禁用动画",
+    "Disabled": "已禁用",
+    "Disconnect": "断开连接",
+    "Disconnect Host": "断开主机连接",
+    "Disconnect from Remote Host": "断开远程主机连接",
+    "Disconnected": "已断开",
+    "Discrete": "独立显卡",
+    "Dismiss": "关闭",
+    "Dismiss Notice": "忽略通知",
+    "Dock Pane": "停靠窗格",
+    "Documentation": "文档",
+    "Don't Add": "不添加",
+    "Don't rename the Rex session; it's the onboarding walkthrough's session.": "请勿重命名 Rex 会话，这是新手引导专用会话。",
+    "Done": "完成",
+    "Don’t Add": "不添加",
+    "Download": "下载",
+    "Download File": "下载文件",
+    "Download New Updates When Available": "发现新版本时自动下载",
+    "Download Now": "立即下载",
+    "Downloaded Server": "已下载服务端",
+    "Downloaded. The bundled server is kept as a way back.": "下载完成，内置服务端已保留以便回退。",
+    "Downloading Update...": "正在下载更新…",
+    "Downloading update...": "正在下载更新…",
+    "Downloads updates in the background and asks to install.": "在后台自动下载更新，并在完成后询问是否安装。",
+    "Draw bold and italic text, only one of them, or neither.": "选择同时绘制粗体和斜体、仅绘制其一，或两者均不绘制。",
+    "Draw the highlight in the accent, a terminal palette color, or the terminal text color.": "使用强调色、终端配色中的颜色或终端文本颜色绘制高亮边框。",
+    "Draw the triangle a context menu uses to keep a submenu open while the mouse heads toward it.": "可视化显示右键菜单用于防止鼠标移向子菜单时误关闭的安全三角区域。",
+    "Dump UI State": "导出 UI 状态",
+    "Dump UI Tree": "导出 UI 树",
+    "Duplicate": "复制",
+    "Duplicate Theme": "复制主题",
+    "Edit": "编辑",
+    "Edit Config File": "编辑配置文件",
+    "Edit Custom Theme...": "编辑自定义主题…",
+    "Edit Host": "编辑主机",
+    "Edit Shell": "编辑 Shell",
+    "Edit Shortcut": "编辑快捷键",
+    "Edit Theme": "编辑主题",
+    "Editor Command": "外部编辑器命令",
+    "Effect shown when the terminal cursor moves.": "终端光标移动时显示的视觉特效。",
+    "Empty folder": "空文件夹",
+    "Enable D3D11 Debug Layer": "启用 D3D11 调试层",
+    "Enable VSync": "启用垂直同步",
+    "Enabled": "已启用",
+    "End of undo history": "已到达撤销历史末尾",
+    "Endpoint": "端点",
+    "Enter Copy Mode": "进入复制模式",
+    "Enter Full Screen": "进入全屏",
+    "Enter Mode": "进入模式",
+    "Enter Passphrase": "输入密钥口令",
+    "Enter Password": "输入密码",
+    "Enter Security Key PIN": "输入安全密钥 PIN 码",
+    "Enter Verification Code": "输入验证码",
+    "Enter a host name or URL.": "请输入主机名或 URL。",
+    "Enter a host name.": "请输入主机名。",
+    "Environment": "环境变量",
+    "Error": "错误",
+    "Error:": "错误：",
+    "Evens out a tab's panes when one opens or closes. Dragged dividers stay put.": "打开或关闭窗格时自动均分同标签页内各窗格大小，手动拖动过的分隔线保持不变。",
+    "Every shortcut you've changed will be reverted to its default.": "所有你修改过的快捷键都将恢复为默认设置。",
+    "Everyone": "所有用户",
+    "Executable": "可执行文件",
+    "Exit": "退出",
+    "Exit All Modes": "退出所有模式",
+    "Exit Copy Mode": "退出复制模式",
+    "Exit Full Screen": "退出全屏",
+    "Exit Mode": "退出模式",
+    "Expand All": "全部展开",
+    "Expand Host": "展开主机",
+    "Expand Session": "展开会话",
+    "Expanded": "展开",
+    "Expanded:": "展开：",
+    "Experimental": "实验性功能",
+    "Export": "导出",
+    "Extends background colors into the padding area. Automatic fills above and below only when the edge row is painted edge to edge.": "将背景色延伸至内边距区域。“自动”仅在边缘行整行着色时填充上下边距。",
+    "Extends the background color into the pane headers.": "将背景色延伸至窗格标题栏。",
+    "Fade": "淡入淡出",
+    "Fade crossfades the highlight to the newly focused pane. Move glides it there. Off moves it at once.": "“淡入淡出”会渐变切换至新聚焦窗格；“移动”会平滑滑动过去；“关闭”则立即切换。",
+    "Failed": "失败",
+    "Failed to copy debug info": "复制调试信息失败",
+    "Failed to copy shortcuts as Lua": "将快捷键复制为 Lua 失败",
+    "Failed to copy version info": "复制版本信息失败",
+    "Fallback fonts": "后备字体",
+    "Fast": "快",
+    "Favorite Current Folder": "收藏当前文件夹",
+    "Favorite Open": "打开收藏夹",
+    "Favorite Picker": "跳转到收藏夹",
+    "Favorite Toggle Current": "收藏/取消收藏当前文件夹",
+    "Favorites": "收藏夹",
+    "February": "二月",
+    "File": "文件",
+    "Files to upload at once": "同时上传文件数",
+    "Fill with program colors": "用程序颜色填充边距",
+    "Filter": "筛选",
+    "Filter or create...": "筛选或新建…",
+    "Find": "查找",
+    "Find Character in Copy Mode": "在复制模式中查找字符",
+    "Find Next": "查找下一个",
+    "Find Previous": "查找上一个",
+    "Find...": "查找…",
+    "Find…": "查找…",
+    "Finish": "完成",
+    "Finish Signing In": "完成登录",
+    "Finish the process in your browser.": "请在浏览器中完成操作。",
+    "Flags": "标志",
+    "Flash the selection when it's copied.": "复制选中文本时短暂闪烁高亮。",
+    "Float Pane": "浮动窗格",
+    "Floating Close": "关闭浮动窗口",
+    "Floating Taskbar Corner": "浮动窗口停靠角",
+    "Focus App Controls": "聚焦应用控件",
+    "Focus Follows Mouse": "鼠标悬停自动聚焦",
+    "Focus Next Pane": "聚焦下一个窗格",
+    "Focus Pane": "聚焦窗格",
+    "Focus Pane Down": "聚焦下方窗格",
+    "Focus Pane Left": "聚焦左侧窗格",
+    "Focus Pane Right": "聚焦右侧窗格",
+    "Focus Pane Up": "聚焦上方窗格",
+    "Focus Previous Pane": "聚焦上一个窗格",
+    "Focus a pane when the mouse moves over it, without having to click.": "鼠标悬停到窗格上时自动聚焦，无需点击。",
+    "Follow the system light or dark mode, or force one.": "跟随系统浅色/深色模式，或强制指定一种外观。",
+    "Font": "字体",
+    "Font Decrease": "减小字号",
+    "Font Increase": "增大字号",
+    "Font Reset": "重置字号",
+    "Font features": "字体特性",
+    "Font size": "字号",
+    "Font tried first for icons the main font is missing, such as Nerd Font and Powerline symbols. Default uses the built-in Symbols Nerd Font.": "主字体缺少图标（如 Nerd Font 和 Powerline 符号）时优先尝试的字体。默认使用内置的 Symbols Nerd Font。",
+    "Font used for tabs, menus and dialogs.": "用于标签页、菜单和对话框等界面的字体。",
+    "Font used in the terminal. Falls back to the default when it isn't installed.": "终端使用的主字体，未安装时将回退到默认字体。",
+    "Font weight": "字重",
+    "Fonts tried in order for characters the main font and the icon font are missing.": "当主字体与图标字体均缺少某些字符时，按顺序尝试的后备字体。",
+    "Footer": "底部栏",
+    "For active panes": "仅活动窗格",
+    "For active tabs": "仅活动标签页",
+    "Force Reload": "强制重新加载",
+    "Force Window Repaint": "强制重绘窗口",
+    "Force bold and italic styles": "强制模拟粗体与斜体",
+    "Force style": "强制使用此样式",
+    "Format": "格式化",
+    "Format Config File": "格式化配置文件",
+    "Format Config File?": "确定格式化配置文件？",
+    "Formatted the config file": "已格式化配置文件",
+    "Forward Port...": "转发端口…",
+    "Forward Port…": "转发端口…",
+    "Frame Timing": "帧耗时",
+    "Frozen": "冰霜",
+    "Gap": "间距",
+    "General": "常规",
+    "Get Started with Rex": "开始使用 Rex",
+    "Git Bash (Admin)": "Git Bash（管理员）",
+    "Give your theme a name.": "请为你的主题命名。",
+    "Global": "全局",
+    "Go To Anything...": "随心跳转…",
+    "Go to Anything…": "随心跳转…",
+    "Go to Directory…": "跳转到目录…",
+    "Go to Favorite...": "跳转到收藏夹…",
+    "Go to Favorite…": "跳转到收藏夹…",
+    "Go to Folder...": "跳转到文件夹…",
+    "Go to Last Tab": "跳转到最后一个标签页",
+    "Go to Session": "跳转到会话",
+    "Go to Tab": "跳转到标签页",
+    "Go to Tab and Go to Last Tab count only the current session's tabs. When off, tabs in a sidebar are counted across every session.": "“跳转到标签页”和“跳转到最后一个标签页”仅在当前会话内计数；关闭后，侧边栏模式下的标签页将跨所有会话统一编号。",
+    "Go to Tab...": "跳转到标签页…",
+    "Go to Window": "跳转到窗口",
+    "Go to favorite...": "跳转到收藏夹…",
+    "Go to folder...": "跳转到文件夹…",
+    "Go to tab, folder or session...": "跳转到标签页、文件夹或会话…",
+    "Go to tab...": "跳转到标签页…",
+    "Goes back to the pane you were in before this one, in any tab or session. Repeat to keep going back.": "返回上一个聚焦过的窗格（可跨标签页或会话），重复执行可继续回退。",
+    "Goto Anything": "随心跳转",
+    "Gradient": "渐变",
+    "Green": "绿色",
+    "Group": "分组",
+    "HTTPS status isn't available.": "无法获取 HTTPS 状态。",
+    "Hardware": "硬件加速",
+    "Header": "顶部栏",
+    "Height": "高度",
+    "Height of the titlebar in pixels, overriding the default. 0 uses the default.": "自定义标题栏高度（像素），设为 0 则使用默认高度。",
+    "Help": "帮助",
+    "Hidden": "隐藏",
+    "Hide": "隐藏",
+    "Hide Details": "隐藏详情",
+    "Hide Window": "隐藏窗口",
+    "Hide mouse while typing": "输入时隐藏鼠标指针",
+    "Hide tab bar when there's only one tab": "仅有一个标签页时隐藏标签栏",
+    "Hide the mouse pointer when you type in a terminal. It comes back when you move the mouse.": "在终端中输入时自动隐藏鼠标指针，移动鼠标后重新显示。",
+    "High Performance Adapter": "高性能显卡",
+    "Highlight Active Pane Edges": "高亮当前窗格边框",
+    "Highlight Color": "高亮颜色",
+    "Highlight Opacity": "高亮不透明度",
+    "Highlight Selected Box": "高亮选中元素",
+    "Highlights the edges of the focused pane. The highlight follows focus between panes.": "高亮显示当前聚焦窗格的边框，并随焦点在窗格间切换。",
+    "Hold Ctrl and scroll the mouse wheel to make the font bigger or smaller.": "按住 Ctrl 并滚动鼠标滚轮以放大或缩小字号。",
+    "Hold Shift, Win, Ctrl, or Alt with this key.": "请配合 Shift、Win、Ctrl 或 Alt 使用此按键。",
+    "Hold Win, Ctrl, or Alt with a key that types a character.": "字符按键需配合 Win、Ctrl 或 Alt 使用。",
+    "Hold down the mouse wheel and move the mouse to scroll. Turn it off to send wheel clicks to the program running in the terminal.": "按住鼠标中键并移动鼠标即可滚动；关闭后中键点击将直接发送给终端内运行的程序。",
+    "Hold the modifiers for Go to Tab on their own, Ctrl+Shift by default, to show each tab's shortcut.": "单独按住“跳转到标签页”的修饰键（默认为 Ctrl+Shift）时，在每个标签页上显示对应快捷键编号。",
+    "Host": "主机",
+    "Host ID": "主机 ID",
+    "Host name or URL": "主机名或 URL",
+    "Host:": "主机：",
+    "Hosts": "主机",
+    "Hover (input)": "悬停（输入）",
+    "How Rex renders on Windows. Restart Rex to apply.": "选择 Rex 在 Windows 上的图形渲染方式，重启 Rex 后生效。",
+    "How far the mouse wheel and trackpad scroll the terminal. 1 follows your system setting for lines per notch.": "鼠标滚轮与触控板每次滚动的距离倍率，1 表示遵循系统默认滚动行数。",
+    "How fast animations play.": "控制界面动画的播放速度。",
+    "How fast the cursor blinks. System follows your system setting. Custom uses Blink interval.": "光标闪烁频率。“跟随系统”使用系统设置，“自定义”则使用下方“闪烁间隔”。",
+    "How long to hold the modifiers, in milliseconds, before tab shortcuts show.": "按住修饰键多久后（毫秒）显示标签页快捷键提示。",
+    "How long until a pane or tab cannot be brought back. Closed programs keep running until the time is up, so Undo Close can bring them back. Off ends them at once.": "关闭后的窗格或标签页可恢复的保留时长。在超时前程序会继续在后台运行，以便通过“撤销关闭”恢复；设为“关闭”则立即终止。",
+    "How many files from one drop copy to another host at the same time.": "单次拖放文件到其他主机时允许同时传输的最大文件数。",
+    "How many pane icons each tab shows. 0 hides them.": "每个标签页最多显示的窗格图标数量，设为 0 则隐藏。",
+    "How much the theme color covers a transparent background, when Tint With Theme is on. 0 shows the backdrop fully. 1 hides it.": "开启“以主题色渲染整个界面”时，主题色对透明背景的遮盖程度。0 为完全透出背景，1 为完全不透明。",
+    "How much to dim unfocused panes.": "降低未聚焦窗格亮度的程度。",
+    "How rounded pane corners are when the pane style is Comfortable.": "窗格样式为“舒适”时的圆角大小。",
+    "How strongly the highlight draws. Inactive windows dim it further.": "当前窗格高亮边框的强度，非活动窗口中会自动进一步减弱。",
+    "Icon fallback font": "图标后备字体",
+    "Ignore": "忽略",
+    "Ignore programs' requests to change the cursor's shape.": "忽略终端内程序发出的修改光标样式请求。",
+    "Image Theme Open": "从图片创建自定义主题",
+    "Images": "图片",
+    "Import": "导入",
+    "Import Theme": "导入主题",
+    "Import Theme File": "导入主题文件",
+    "Import Theme File...": "导入主题文件…",
+    "Import a Ghostty theme file": "导入 Ghostty 主题文件",
+    "Imported Theme": "已导入主题",
+    "Imports a Ghostty theme file as a custom theme.": "将 Ghostty 主题文件导入为自定义主题。",
+    "Improve Legibility": "增强可读性",
+    "In Selection": "在选区内查找",
+    "Inactive Pane Dim Amount": "非活动窗格暗化程度",
+    "Include pane header": "包含窗格标题栏",
+    "Increase Font Size": "增大字号",
+    "Index must be positive.": "索引必须为正数。",
+    "Insert File": "插入文件",
+    "Insert File...": "插入文件…",
+    "Insert File…": "插入文件…",
+    "Insert Path Text": "插入路径",
+    "Insert Path...": "插入路径…",
+    "Insert Path…": "插入路径…",
+    "Insert mode": "插入模式",
+    "Insert path...": "插入路径…",
+    "Inspect Box Under Cursor": "检查指针下方元素",
+    "Inspector": "检查器",
+    "Install": "安装",
+    "Install For": "安装范围",
+    "Install Now": "立即安装",
+    "Install Path": "安装路径",
+    "Install Rex Server as a System Service": "将 Rex 服务端安装为系统服务",
+    "Install Rex for Agents": "为智能体安装 Rex 技能",
+    "Install Update": "安装更新",
+    "Install for everyone on this computer. Asks for administrator permission.": "为此计算机上的所有用户安装（需要管理员权限）。",
+    "Install for your account only": "仅为当前账户安装",
+    "Install the Rex skill to let agents use Rex.": "安装 Rex 技能以允许智能体操作 Rex。",
+    "Install to give your agents the ability to fully drive Rex.": "安装后即可让你的智能体全面操控 Rex。",
+    "Install updates as soon as they're found. They apply after Rex restarts.": "发现更新后立即自动安装，并在 Rex 重启后生效。",
+    "Install, uninstall or modify the installation.": "安装、卸载或修改当前安装。",
+    "Installation": "安装",
+    "Installed": "已安装",
+    "Installed Path": "已安装路径",
+    "Installed Version": "已安装版本",
+    "Installed, running a portable copy": "已安装（当前运行的是便携版）",
+    "Installer Show": "打开安装设置",
+    "Installs the Rex skill and hooks for Claude Code, Codex, and other agents.": "为 Claude Code、Codex 等智能体安装 Rex 技能与钩子。",
+    "Integrated": "集成显卡",
+    "Integrations": "集成",
+    "Interface": "界面",
+    "Interface style": "界面风格",
+    "It's working in the pane on the right.": "它正在右侧窗格中运行。",
+    "Italic Only": "仅斜体",
+    "Its sessions keep running. Add it again to reach them.": "其上的会话会继续运行，重新添加该主机即可再次连接。",
+    "Its terminal opens in the pane on the right.": "其终端已在右侧窗格打开。",
+    "January": "一月",
+    "Joins characters like -> and != into single symbols.": "将 ->、!= 等字符组合渲染为连字元符号。",
+    "July": "七月",
+    "Jump to Next Prompt": "跳转到下一个提示符",
+    "Jump to Previous Prompt": "跳转到上一个提示符",
+    "June": "六月",
+    "Just Me": "仅当前用户",
+    "Keep": "保留",
+    "Keep Go to Tab in the current session": "“跳转到标签页”仅限当前会话",
+    "Keep Rex in the tray after the last window closes.": "关闭最后一个窗口后将 Rex 保留在系统托盘中继续运行。",
+    "Keybinds": "按键绑定",
+    "Keyboard Shortcuts": "键盘快捷键",
+    "Keymap Config Copy Path": "复制快捷键配置文件路径",
+    "Keymap Config Open": "打开快捷键配置文件",
+    "Keymap Copy Lua": "将快捷键复制为 Lua",
+    "Label": "名称标签",
+    "Large": "大",
+    "Last Checked: Never": "上次检查：从未",
+    "Last Tab": "最后一个标签页",
+    "Last failure": "上次失败",
+    "Last update check": "上次检查更新",
+    "Later": "稍后",
+    "Launch after install": "安装完成后启动",
+    "Learn More": "了解更多",
+    "Left": "左侧",
+    "Left Edge": "左边缘",
+    "Less": "更少",
+    "Let Rex and other clients perform actions in this app.": "允许 Rex CLI 及其他客户端向本应用发送并执行控制动作。",
+    "Ligatures": "字体连字",
+    "Light": "浅色",
+    "Light Mode": "浅色模式",
+    "Light Mode Palettes": "浅色模式配色方案",
+    "Light Theme Color Palette": "浅色主题配色方案",
+    "Limit access to your Tailscale account": "仅限本 Tailscale 账户访问",
+    "Line height": "行高",
+    "List Cancel": "取消选择",
+    "List Confirm": "确认选择",
+    "List Next": "下一项",
+    "List Prev": "上一项",
+    "List Previous": "上一项",
+    "List Shells": "列出所有 Shell",
+    "List every installed font for the terminal font family, not just monospaced ones.": "在终端字体列表中显示系统已安装的全部字体，而不仅限于等宽字体。",
+    "Listening...": "正在监听…",
+    "Loading": "加载",
+    "Loading the release notes…": "正在加载发行说明…",
+    "Loading...": "加载中…",
+    "Loading…": "加载中…",
+    "Local": "本地",
+    "Local Server": "本地服务端",
+    "Local only": "仅限本地",
+    "Location": "位置",
+    "Lock": "锁定",
+    "Lost connection": "连接已断开",
+    "Lost the connection to the Rex server. Try again.": "与 Rex 服务端断开连接，请重试。",
+    "Lua Function": "Lua 函数",
+    "Magenta": "洋红",
+    "Make terminal backgrounds see-through too. Turns off ClearType for terminal text when Background Opacity is below 0.5.": "同时使终端背景透明。当背景不透明度低于 0.5 时，会自动关闭终端文本的 ClearType。",
+    "Make the window background see-through.": "使窗口背景呈现半透明效果。",
+    "Makes dark text stronger, in the terminal and the interface. The default is 0.5.": "增强终端与界面中深色文字的对比度，默认值为 0.5。",
+    "Manage the Rex servers on other computers you're connected to.": "管理已连接的其他计算机上的 Rex 服务端。",
+    "March": "三月",
+    "Mark Pane Unread": "将窗格标记为未读",
+    "Mark Unread": "标记为未读",
+    "Mark as Unread": "标记为未读",
+    "Match Case": "区分大小写",
+    "Max FPS": "最大帧率",
+    "Max Size": "最大尺寸",
+    "Maximize": "最大化",
+    "Maximize Pane": "最大化窗格",
+    "May": "五月",
+    "Memory": "内存",
+    "Menu": "菜单",
+    "Menus and Toasts": "菜单与提示",
+    "Merge": "合并",
+    "Message": "消息",
+    "Mica": "云母 (Mica)",
+    "Migrate": "迁移",
+    "Migrate your config to Rex": "将你的配置迁移至 Rex",
+    "Min Size": "最小尺寸",
+    "Minimal": "极简",
+    "Minimize": "最小化",
+    "Minimize Floating Window": "最小化浮动窗口",
+    "Minimize Floating Windows": "最小化所有浮动窗口",
+    "Minimize to Tray": "最小化到托盘",
+    "Minimize to Tray on Quit": "关闭窗口时最小化到托盘",
+    "Minimized Windows": "已最小化的窗口",
+    "Minimum Power Adapter": "节能显卡",
+    "Missing install options": "缺少安装选项",
+    "Missing the copy of Rex to update": "未找到需要更新的 Rex 副本",
+    "Mode": "模式",
+    "Modified": "已修改",
+    "Modify": "修改",
+    "More": "更多",
+    "Move": "滑动",
+    "Move Copy Mode Cursor": "移动复制模式光标",
+    "Move Host Down": "下移主机",
+    "Move Host Up": "上移主机",
+    "Move Pane": "移动窗格",
+    "Move Pane Down": "向下移动窗格",
+    "Move Pane Left": "向左移动窗格",
+    "Move Pane Right": "向右移动窗格",
+    "Move Pane Up": "向上移动窗格",
+    "Move Pane to New Tab": "将窗格移至新标签页",
+    "Move Pane to Tab…": "将窗格移至标签页…",
+    "Move Rex out of Downloads to use it as a portable app": "请将 Rex 移出“下载”文件夹以作为便携版使用",
+    "Move Session Down": "下移会话",
+    "Move Session Up": "上移会话",
+    "Move Tab": "移动标签页",
+    "Move Tab Backward": "向前移动标签页",
+    "Move Tab Down": "下移标签页",
+    "Move Tab Forward": "向后移动标签页",
+    "Move Tab Up": "上移标签页",
+    "Move Tab to New Window": "将标签页移至新窗口",
+    "Move Tab to Next Session": "将标签页移至下一个会话",
+    "Move Tab to Previous Session": "将标签页移至上一个会话",
+    "Move Tab to Session…": "将标签页移至会话…",
+    "Move pane to tab...": "将窗格移至标签页…",
+    "Move to Session": "移至会话",
+    "Moves through the focused terminal's scrollback and selects text with the keyboard.": "在当前终端的回滚缓冲区中使用键盘移动并选择文本。",
+    "Moving a tab to another session needs a newer Rex server. Update the server, then try again.": "将标签页移动到其他会话需要更新版 Rex 服务端，请更新服务端后重试。",
+    "Mute": "静音",
+    "Mute Tab": "静音标签页",
+    "Muted Text": "次要文本",
+    "NEW": "新",
+    "Name": "名称",
+    "Name this computer in client lists and for targeting it from rex commands.": "在客户端列表中标识此计算机的名称，也可供 rex 命令指定目标时使用。",
+    "Navigate Back": "返回上一个窗格",
+    "Navigate Forward": "前进到下一个窗格",
+    "Needs a newer Rex": "需要更新版 Rex",
+    "Needs an older Rex": "需要较旧版 Rex",
+    "Neither": "均不启用",
+    "Never": "从不",
+    "New Custom Theme from Image": "从图片创建自定义主题",
+    "New Custom Theme from Image...": "从图片创建自定义主题…",
+    "New Custom Theme...": "新建自定义主题…",
+    "New Floating Pane": "新建浮动窗格",
+    "New From Image": "从图片新建",
+    "New Local Session": "新建本地会话",
+    "New Session": "新建会话",
+    "New Session on Host": "在主机上新建会话",
+    "New Session on Host…": "在主机上新建会话…",
+    "New Sessions": "新建会话",
+    "New Tab": "新建标签页",
+    "New Tab: Shell": "新建标签页：Shell",
+    "New Theme": "新建主题",
+    "New Window": "新建窗口",
+    "New session on host...": "在主机上新建会话…",
+    "New tabs open": "新建标签页打开",
+    "Next": "下一步",
+    "Next Match": "下一个匹配项",
+    "Next Session": "下一个会话",
+    "Next Tab": "下一个标签页",
+    "No": "否",
+    "No Favorites": "暂无收藏",
+    "No GUI Overrides Yet": "暂无界面覆盖",
+    "No active sessions": "暂无活动会话",
+    "No conflicts": "无冲突",
+    "No favorites yet": "暂无收藏夹",
+    "No items": "暂无项目",
+    "No matches": "无匹配项",
+    "No matching commands": "没有匹配的命令",
+    "No matching tabs": "没有匹配的标签页",
+    "No matching themes": "没有匹配的主题",
+    "No notifications": "暂无通知",
+    "No options": "无可用选项",
+    "No other sessions": "没有其他会话",
+    "No other tabs": "没有其他标签页",
+    "No port forwards": "暂无端口转发",
+    "No processes are reporting activity": "暂无报告活动的进程",
+    "No recent folders": "暂无最近文件夹",
+    "No recent sessions": "暂无最近会话",
+    "No release found": "未找到发行版本",
+    "No results": "无结果",
+    "No saved hosts": "暂无已保存的主机",
+    "No shortcut": "无快捷键",
+    "No shortcuts found": "未找到匹配的快捷键",
+    "No unknown keys in the config file": "配置文件中没有未知键",
+    "No update is waiting to be installed": "当前没有待安装的更新",
+    "No uploads": "暂无上传任务",
+    "No user themes to reset": "没有可重置的自定义主题",
+    "None": "无",
+    "Normal": "正常",
+    "Normal mode": "正常模式",
+    "Not Now": "暂不",
+    "Not a folder": "不是文件夹",
+    "Not connected": "未连接",
+    "Not installed": "未安装",
+    "Not reported": "未上报",
+    "Not running": "未运行",
+    "Not serving over Tailscale.": "未通过 Tailscale 提供服务。",
+    "Note:": "提示：",
+    "Nothing matches": "无匹配结果",
+    "Notice Dismiss": "忽略通知",
+    "Notifications": "通知",
+    "November": "十一月",
+    "OFFLINE": "离线",
+    "OK": "确定",
+    "ONLINE": "在线",
+    "October": "十月",
+    "Off": "关闭",
+    "On": "开启",
+    "On Hover": "悬停时",
+    "Onboarding": "新手引导",
+    "Onboarding Open": "打开新手引导",
+    "Only redraw the parts of the window that changed. Takes effect after restarting Rex.": "仅重绘窗口中发生变化的区域，重启 Rex 后生效。",
+    "Only show the close button on inactive tabs while the mouse is over them.": "仅当鼠标悬停在非活动标签页上时显示其关闭按钮。",
+    "Opacity": "不透明度",
+    "Open Anyway": "仍然打开",
+    "Open Command Palette": "打开命令面板",
+    "Open Config File": "打开配置文件",
+    "Open Config File Folder": "打开配置文件夹",
+    "Open DNS Settings": "打开 DNS 设置",
+    "Open Folder": "打开文件夹",
+    "Open Link": "打开链接",
+    "Open Logs Folder": "打开日志文件夹",
+    "Open New Tab": "打开新标签页",
+    "Open New Tab: Command Prompt": "新建标签页：命令提示符",
+    "Open New Tab: Command Prompt (Admin)": "新建标签页：命令提示符（管理员）",
+    "Open New Tab: PowerShell (Admin)": "新建标签页：PowerShell（管理员）",
+    "Open New Tab: WSL (Admin)": "新建标签页：WSL（管理员）",
+    "Open Onboarding Session…": "打开新手引导会话…",
+    "Open Rex": "打开 Rex",
+    "Open Rex Setup...": "打开 Rex 安装设置…",
+    "Open Rex Setup…": "打开 Rex 安装设置…",
+    "Open Tailscale DNS settings": "打开 Tailscale DNS 设置",
+    "Open URL": "打开链接",
+    "Open in Explorer": "在文件资源管理器中打开",
+    "Open in File Explorer": "在文件资源管理器中打开",
+    "Open in Terminal": "在终端中打开",
+    "Open menu with Alt": "按 Alt 键打开主菜单",
+    "OpenType features for the terminal font, such as zero for a slashed zero or ss01. Put a - in front of one to turn it off, or use ss01=2 to pick a value.": "终端字体的 OpenType 特性，例如用 zero 启用带斜杠的零或 ss01。在名称前加 - 可关闭特性，或使用 ss01=2 指定取值。",
+    "Opens the folder with the Rex executable.": "打开 Rex 可执行文件所在的文件夹。",
+    "Optional": "可选",
+    "Optional. Run as a tagged device so your tailnet's policy decides who can connect.": "可选。以带标签设备身份运行，由你的 Tailnet 策略决定允许谁连接。",
+    "Optional. The URL of a self-hosted control server. Leave empty to use Tailscale.": "可选。自建控制服务器的 URL，留空则使用官方 Tailscale。",
+    "Other": "其他",
+    "Outline in red the parts of the window that changed each frame, when tiled rendering is on.": "启用分块渲染时，用红框标出每帧中发生变化的窗口区域。",
+    "Outline the box the cursor shader draws in.": "用边框标出光标特效着色器的绘制范围。",
+    "Overflow": "溢出",
+    "Overridden": "已覆盖",
+    "Overrides the palette's accent color in dark mode.": "在深色模式下覆盖当前配色方案的强调色。",
+    "Overrides the palette's accent color in light mode.": "在浅色模式下覆盖当前配色方案的强调色。",
+    "Overwrite": "覆盖",
+    "PORTABLE": "便携版",
+    "Padding": "内边距",
+    "Padding X": "水平内边距",
+    "Padding Y": "垂直内边距",
+    "Page Down": "下一页",
+    "Page Left": "向左翻页",
+    "Page Right": "向右翻页",
+    "Page Up": "上一页",
+    "Pair": "配对",
+    "Pair Device": "配对设备",
+    "Pair Device with QR Code…": "通过二维码配对设备…",
+    "Palette name": "配色名称",
+    "Palettes": "配色方案",
+    "Pane": "窗格",
+    "Pane Balance": "均衡所有分屏",
+    "Pane Buttons": "窗格按钮",
+    "Pane Buttons: Close Pane": "窗格按钮：关闭窗格",
+    "Pane Buttons: Float Pane": "窗格按钮：浮动窗格",
+    "Pane Buttons: Maximize Pane": "窗格按钮：最大化窗格",
+    "Pane Buttons: Minimize Floating Window": "窗格按钮：最小化浮动窗口",
+    "Pane Buttons: Split Down": "窗格按钮：向下拆分",
+    "Pane Buttons: Split Right": "窗格按钮：向右拆分",
+    "Pane Close": "关闭窗格",
+    "Pane Close Others": "关闭其他窗格",
+    "Pane Copy ID": "复制窗格 ID",
+    "Pane Float Toggle": "切换窗格浮动",
+    "Pane Focus": "聚焦窗格",
+    "Pane Focus Move": "移动窗格焦点",
+    "Pane Header Reveal": "显示窗格标题栏",
+    "Pane Headers": "窗格标题栏",
+    "Pane Mark Read": "将窗格标记为已读",
+    "Pane Mark Unread": "将窗格标记为未读",
+    "Pane Maximize Toggle": "切换窗格最大化",
+    "Pane Minimize All Floating": "最小化所有浮动窗口",
+    "Pane Minimize Floating": "最小化浮动窗口",
+    "Pane Move": "移动窗格",
+    "Pane Move To New Tab": "将窗格移至新标签页",
+    "Pane Move To Tab": "将窗格移至标签页",
+    "Pane Move To Tab Picker": "将窗格移至标签页",
+    "Pane New Floating": "新建浮动窗格",
+    "Pane Next": "聚焦下一个窗格",
+    "Pane Prev": "聚焦上一个窗格",
+    "Pane Radius": "窗格圆角半径",
+    "Pane Rename": "重命名窗格",
+    "Pane Rename Prompt": "重命名窗格",
+    "Pane Send Key": "向窗格发送按键",
+    "Pane Spacing": "窗格间距",
+    "Pane Split": "拆分窗格",
+    "Pane Split Auto": "自动拆分窗格",
+    "Pane Split Down": "向下拆分窗格",
+    "Pane Split Left": "向左拆分窗格",
+    "Pane Split Right": "向右拆分窗格",
+    "Pane Split Up": "向上拆分窗格",
+    "Pane Style": "窗格样式",
+    "Pane headers are already shown": "窗格标题栏已处于显示状态",
+    "Panes": "窗格",
+    "Pass value, increase or decrease.": "请传入 value、increase 或 decrease。",
+    "Passphrase": "密钥口令",
+    "Password": "密码",
+    "Paste": "粘贴",
+    "Paste Unsafe Text?": "粘贴可能不安全的文本？",
+    "Paste from the clipboard on right click.": "点击鼠标右键时从剪贴板粘贴。",
+    "Paste from the clipboard when you click the mouse wheel in a terminal. While it's on, Scroll with wheel click doesn't work in terminals.": "在终端中点击鼠标滚轮时从剪贴板粘贴。开启后“按住滚轮拖动滚动”将在终端内停用。",
+    "Paste into Terminal": "粘贴到终端",
+    "Paste on middle click": "中键点击粘贴",
+    "Paste on right click": "右键点击粘贴",
+    "Paste this prompt into any agent, any time, in a Rex terminal or any other.": "随时将此提示词粘贴到任意智能体中运行（在 Rex 或其他终端均可）。",
+    "Pasted": "已粘贴",
+    "Path": "路径",
+    "Pause": "暂停",
+    "Performance": "性能",
+    "Pin": "固定",
+    "Platform": "平台",
+    "Play Test Jingle": "播放测试提示音",
+    "Play Test Jingle Sound": "播放测试提示音",
+    "Play Typing Sounds": "播放打字按键音",
+    "Play a bell when a program rings the terminal bell.": "当程序触发终端响铃时播放提示音。",
+    "Play a faint click for each key typed into the terminal.": "在终端中每次按键时播放轻微的敲击音效。",
+    "Play animation on copy": "复制时播放闪烁动画",
+    "Port Forward Browse": "在浏览器中打开转发端口",
+    "Port Forward Close Picker": "关闭端口转发",
+    "Port Forward Prompt": "转发端口",
+    "Port Forward Start": "启动端口转发",
+    "Port forwarding needs a session on a remote host": "端口转发需要在远程主机上打开会话",
+    "Portable": "便携版",
+    "PowerShell (Admin)": "PowerShell（管理员）",
+    "Prefer generated titles": "优先显示自动生成的标题",
+    "Preferences": "偏好设置",
+    "Preferred GPU Driver": "首选 GPU 驱动",
+    "Preferred Hostname": "首选主机名",
+    "Preparing to Sign In…": "正在准备登录…",
+    "Preparing to sign in...": "正在准备登录…",
+    "Press Any Key": "请按任意键",
+    "Press Enter to use what you typed": "按 Enter 使用当前输入内容",
+    "Press a key to send it to the terminal": "按下任意键以发送至终端",
+    "Press any key": "请按任意键",
+    "Pressing and releasing Alt on its own opens the main menu. Turn this off if Alt opens the menu while you switch input methods or type with Alt.": "单独按下并松开 Alt 键时打开主菜单。若在切换输入法或使用 Alt 组合键时误触菜单，请关闭此项。",
+    "Preview": "预览版",
+    "Preview:": "预览版：",
+    "Previous": "上一步",
+    "Previous Match": "上一个匹配项",
+    "Previous Session": "上一个会话",
+    "Previous Tab": "上一个标签页",
+    "Processors": "处理器",
+    "Product": "产品",
+    "Profiler Toggle": "切换性能分析器",
+    "Profiler: Off": "性能分析器：关",
+    "Program Status": "程序状态",
+    "Programs can send notifications with OSC 9 or OSC 777.": "允许终端程序通过 OSC 9 或 OSC 777 发送通知。",
+    "Properties": "属性",
+    "Publisher": "发布者",
+    "Puts every shortcut back to its default.": "将所有快捷键恢复为默认设置。",
+    "Quit": "退出",
+    "Quit Rex": "退出 Rex",
+    "RAW": "原始输入",
+    "RAW INPUT": "原始输入",
+    "RECONNECTING": "重连中",
+    "Rainbow": "彩虹",
+    "Randomize Colors": "随机配色",
+    "Raw input mode off": "原始输入模式已关闭",
+    "Raw input mode on": "原始输入模式已开启",
+    "Ready": "就绪",
+    "Ready to connect...": "准备连接…",
+    "Recent": "最近",
+    "Recent Folders": "最近文件夹",
+    "Recent Sessions": "最近会话",
+    "Recommended": "推荐",
+    "Reconnecting": "正在重连",
+    "Reconnecting…": "正在重连…",
+    "Record Shortcut": "录制快捷键",
+    "Recording...": "正在录制…",
+    "Red": "红色",
+    "Redo": "重做",
+    "Reduce Effects Without a GPU": "无 GPU 时降低视觉特效",
+    "Refresh": "刷新",
+    "Refresh Sessions": "刷新会话",
+    "Regex": "正则",
+    "Reject": "拒绝",
+    "Relaunch Now": "立即重启",
+    "Release Notes": "发行说明",
+    "Released": "发布于",
+    "Releases for everyone. Not available yet.": "面向所有用户的正式版本，暂未发布。",
+    "Reload": "重新加载",
+    "Reload Config": "重新加载配置",
+    "Reload Window": "重新加载窗口",
+    "Remote Address": "远程地址",
+    "Remote Connect": "连接远程主机",
+    "Remote Connect Prompt": "连接远程主机",
+    "Remote Control": "远程控制",
+    "Remote Disconnect": "断开远程主机",
+    "Remote Host": "远程主机",
+    "Remote Host Picker": "切换远程主机",
+    "Remote Host Remove": "移除远程主机",
+    "Remote Host Remove Picker": "移除远程主机",
+    "Remote Hosts": "远程主机",
+    "Remove": "移除",
+    "Remove Host...": "移除主机…",
+    "Remove Host…": "移除主机…",
+    "Remove Shortcut": "移除快捷键",
+    "Remove Unknown Keys from Config File": "移除配置文件中的未知键",
+    "Remove host...": "移除主机…",
+    "Remove the Rex Server service?": "确定移除 Rex 服务端系统服务？",
+    "Removing it stops the server and ends everything running in your sessions.": "移除会停止服务端，并终止所有会话中正在运行的程序。",
+    "Removing this computer's saved Tailscale login…": "正在移除本机保存的 Tailscale 登录信息…",
+    "Rename": "重命名",
+    "Rename Pane": "重命名窗格",
+    "Rename Pane...": "重命名窗格…",
+    "Rename Session": "重命名会话",
+    "Rename Session...": "重命名会话…",
+    "Rename Tab": "重命名标签页",
+    "Rename Tab...": "重命名标签页…",
+    "Rename pane...": "重命名窗格…",
+    "Rename session...": "重命名会话…",
+    "Rename tab...": "重命名标签页…",
+    "Render bold and italic": "渲染粗体与斜体",
+    "Render terminal text with ClearType subpixel antialiasing.": "使用 ClearType 次像素抗锯齿渲染终端文本。",
+    "Rendering": "渲染",
+    "Reopen": "重新打开",
+    "Reopen Browser": "重新打开浏览器",
+    "Reopen the window where it was, and at the size it was, when Rex last closed.": "重新打开 Rex 时恢复上次关闭时的窗口位置与尺寸。",
+    "Reopens the pane you closed most recently. Repeat to reopen the one before.": "重新打开最近关闭的窗格，重复执行可继续恢复更早关闭的窗格。",
+    "Repeat Copy Mode Character Find": "重复复制模式字符查找",
+    "Repeat Copy Mode Search": "重复复制模式搜索",
+    "Replace": "替换",
+    "Report Issue": "反馈问题",
+    "Required": "必填",
+    "Requires admin privileges": "需要管理员权限",
+    "Reset": "重置",
+    "Reset All": "全部重置",
+    "Reset All Shortcuts...": "重置所有快捷键…",
+    "Reset All Shortcuts?": "确定重置所有快捷键？",
+    "Reset All User Themes...": "重置所有自定义主题…",
+    "Reset All User Themes?": "确定重置所有自定义主题？",
+    "Reset All…": "全部重置…",
+    "Reset Font Size": "重置字号",
+    "Reset Shells?": "确定重置 Shell 列表？",
+    "Reset Shortcut": "重置快捷键",
+    "Reset Terminal": "重置终端",
+    "Reset Zoom": "重置缩放",
+    "Reset to Default": "恢复默认",
+    "Reset to default": "恢复默认",
+    "Reset...": "重置…",
+    "Resets the terminal to its initial state and clears the screen and scrollback.": "将终端重置为初始状态，并清空屏幕与回滚历史。",
+    "Reset…": "重置…",
+    "Resize Pane": "调整窗格大小",
+    "Restart": "重启",
+    "Restart Now": "立即重启",
+    "Restart Rex Server?": "确定重启 Rex 服务端？",
+    "Restart Rex to change the D3D11 debug layer": "请重启 Rex 以应用 D3D11 调试层更改",
+    "Restart Rex to change the GPU driver": "请重启 Rex 以应用 GPU 驱动更改",
+    "Restart Rex to change tiled rendering": "请重启 Rex 以应用分块渲染更改",
+    "Restart Server": "重启服务端",
+    "Restart Server...": "重启服务端…",
+    "Restart Server…": "重启服务端…",
+    "Restart the Rex server to apply the anonymous connections setting": "请重启 Rex 服务端以应用匿名连接设置",
+    "Restart to Update": "重启以完成更新",
+    "Restart to go back to the server that comes with Rex.": "重启以切回 Rex 自带的内置服务端。",
+    "Restarting the server…": "正在重启服务端…",
+    "Restarting…": "正在重启…",
+    "Restore": "还原",
+    "Restore Defaults": "恢复默认设置",
+    "Restore Pane": "还原窗格",
+    "Restore Session Name": "恢复会话原名",
+    "Restore Tab Name": "恢复标签页原名",
+    "Restore Window Position": "恢复上次窗口位置与大小",
+    "Restore to This Window": "还原到此窗口",
+    "Restored the previous shortcuts": "已恢复之前的快捷键",
+    "Resume": "继续",
+    "Retry": "重试",
+    "Retry All": "全部重试",
+    "Return to Migration": "返回迁移",
+    "Returns to the pane that Navigate Back left. Repeat to go forward again.": "前进到“返回上一个窗格”之前所在的窗格，重复执行可继续前进。",
+    "Reveal": "显示",
+    "Reveal Pane Header": "显示窗格标题栏",
+    "Reveal Toolbar": "显示工具栏",
+    "Rex Agent Skill": "Rex 智能体技能",
+    "Rex Server": "Rex 服务端",
+    "Rex Setup...": "Rex 安装程序…",
+    "Rex and this server understand each other fully.": "Rex 与此服务端协议完全兼容。",
+    "Rex couldn't open your browser. Use Reopen Browser to try again.": "Rex 无法打开浏览器，请点击“重新打开浏览器”重试。",
+    "Rex couldn't open your browser. Use Reopen to try again.": "Rex 无法打开浏览器，请点击“重新打开”重试。",
+    "Rex couldn't start Tailscale to remove the saved login. Try again.": "Rex 无法启动 Tailscale 以清除已保存的登录信息，请重试。",
+    "Rex couldn’t find ssh on this computer.": "Rex 未能在此计算机上找到 ssh。",
+    "Rex couldn’t read the shell’s current folder.": "Rex 无法读取 Shell 当前所在文件夹。",
+    "Rex for Windows": "Rex Windows 版",
+    "Rex found problems in the new config": "Rex 在新配置中发现问题",
+    "Rex has its own Tailscale connection, separate from the Tailscale app. Sign in to pair your other devices.": "Rex 拥有独立的内置 Tailscale 连接，与 Tailscale 客户端互不干扰。登录后即可配对其他设备。",
+    "Rex is installed for your account, but removing the copy for all users needs administrator permission": "Rex 当前安装在你的账户下，移除所有用户的副本需要管理员权限",
+    "Rex is signed in to Tailscale but isn't serving. Turn it on to pair your other devices.": "Rex 已登录 Tailscale，但尚未开启服务。请开启以配对其他设备。",
+    "Rex isn't connected to a server.": "Rex 未连接到任何服务端。",
+    "Rex isn't on your tailnet yet": "Rex 尚未加入你的 Tailnet",
+    "Rex needs administrator permission to install for all users": "为所有用户安装需要管理员权限",
+    "Rex needs administrator permission to uninstall": "卸载 Rex 需要管理员权限",
+    "Rex needs administrator permission to update": "更新 Rex 需要管理员权限",
+    "Rex on this computer reaches your saved tailnet hosts through this server, without the Tailscale app.": "本机 Rex 将通过此服务端访问已保存的 Tailnet 主机，无需额外安装 Tailscale 应用。",
+    "Rex reloaded it with no problems. Continue when you're ready.": "Rex 已顺利重新加载配置，准备好后请继续。",
+    "Rex sent a WebSocket close frame with a truncated status": "Rex 发送了状态截断的 WebSocket 关闭帧",
+    "Rex sent a WebSocket continuation frame with no message to continue": "Rex 发送了缺少前续消息的 WebSocket 延续帧",
+    "Rex sent a WebSocket frame with reserved bits set": "Rex 发送了包含保留位的 WebSocket 帧",
+    "Rex sent a fragmented or oversized WebSocket control frame": "Rex 发送了分片或过大的 WebSocket 控制帧",
+    "Rex sent a masked WebSocket frame": "Rex 发送了带掩码的 WebSocket 帧",
+    "Rex server": "Rex 服务端",
+    "Rex server runs a different copy of Rex and was left running": "Rex 服务端正在运行另一个 Rex 副本，已保持其运行",
+    "Rex server runs as a Windows service and was left running": "Rex 服务端正作为 Windows 服务运行，已保持其运行",
+    "Rex started a WebSocket message before finishing the last one": "Rex 在上一条消息结束前开始了新的 WebSocket 消息",
+    "Rex turned off tailnet serving. Check the server log, then retry.": "Rex 已关闭 Tailnet 服务，请检查服务端日志后重试。",
+    "Rex will verify the caller is signed in to your Tailscale account.": "Rex 将验证连接方是否已登录你的 Tailscale 账户。",
+    "Right": "右侧",
+    "Right Edge": "右边缘",
+    "Run": "运行",
+    "Run as administrator": "以管理员身份运行",
+    "Running": "运行中",
+    "Running with Issues": "运行中（存在问题）",
+    "SEARCH": "搜索",
+    "SSH": "SSH",
+    "SSH Question": "SSH 验证提示",
+    "SSH agent": "SSH 代理",
+    "SSH agent socket": "SSH 代理套接字",
+    "Save": "保存",
+    "Save & Apply": "保存并应用",
+    "Save As...": "另存为…",
+    "Save As…": "另存为…",
+    "Saved": "已保存",
+    "Saving...": "保存中…",
+    "Saving…": "保存中…",
+    "Scales the interface, including UI and terminal text.": "按比例缩放整个界面，包括 UI 元素与终端文字。",
+    "Scroll Down": "向下滚动",
+    "Scroll Here": "滚动到此处",
+    "Scroll Left": "向左滚动",
+    "Scroll Page Down": "向下翻页",
+    "Scroll Page Up": "向上翻页",
+    "Scroll Right": "向右滚动",
+    "Scroll Up": "向上滚动",
+    "Scroll by Lines": "按行滚动",
+    "Scroll by Pages": "按页滚动",
+    "Scroll speed multiplier": "滚动速度倍率",
+    "Scroll to Bottom": "滚动到底部",
+    "Scroll to Top": "滚动到顶部",
+    "Scroll with wheel click": "按住滚轮拖动滚动",
+    "Scrollbar Bar Padding": "滚动条滑块边距",
+    "Scrollbar Bar Radius": "滚动条圆角半径",
+    "Scrollbar Gutter Size": "滚动条轨道宽度",
+    "Scrolling": "滚动",
+    "Search": "搜索",
+    "Search in Copy Mode": "在复制模式中搜索",
+    "Search shortcuts": "搜索快捷键",
+    "Search...": "搜索…",
+    "Search…": "搜索…",
+    "See what happened in the pane on the right.": "请在右侧窗格中查看详情。",
+    "See what's unavailable": "查看不可用功能",
+    "See where Rex is installed, check for updates, change its shortcuts or uninstall it.": "查看 Rex 的安装位置、检查更新、管理快捷方式或卸载程序。",
+    "Select": "选择",
+    "Select All": "全选",
+    "Select All in Pane": "全选窗格内容",
+    "Select Session…": "选择会话…",
+    "Select Theme...": "选择主题…",
+    "Select in Copy Mode": "在复制模式中选择",
+    "Select...": "选择…",
+    "Selected (Ctrl to lock)": "已选中（按 Ctrl 锁定）",
+    "Selected (locked, Ctrl to unlock)": "已选中（已锁定，按 Ctrl 解锁）",
+    "Selected Text": "选中文本",
+    "Selection": "选择与剪贴板",
+    "Selects everything in the focused terminal, including its scrollback.": "选中当前终端的全部内容（包含回滚历史）。",
+    "Select…": "选择…",
+    "Send": "发送",
+    "Send Feedback": "发送反馈",
+    "Send Key": "发送按键",
+    "Send Next Key to Terminal": "将下一个按键直接发送至终端",
+    "Send a notification when a program needs you, fails or finishes while Rex is in the background. Click it to open the tab.": "当 Rex 处于后台时，若程序需要交互、出错或完成，则发送系统通知；点击通知可直接跳转到对应标签页。",
+    "Send with": "发送快捷键",
+    "Sends files from this device to the terminal and types their paths.": "将本机文件发送到终端并自动输入其路径。",
+    "September": "九月",
+    "Serve over Tailscale": "通过 Tailscale 提供服务",
+    "Server": "服务端",
+    "Server Autostart Set": "设置服务端自启",
+    "Server Channel": "服务端更新通道",
+    "Server Restart": "重启服务端",
+    "Server Service Toggle": "切换服务端系统服务",
+    "Server Start": "启动服务端",
+    "Server Status": "服务端状态",
+    "Server Stop": "停止服务端",
+    "Server Update": "更新服务端",
+    "Server Updater Install": "安装服务端更新",
+    "Server Updater Use Bundled": "使用内置服务端",
+    "Server Version": "服务端版本",
+    "Server:": "服务端：",
+    "Server: Limit access to your Tailscale account": "服务端：仅限本 Tailscale 账户访问",
+    "Server: Preferred Hostname": "服务端：首选主机名",
+    "Server: Serve over Tailscale": "服务端：通过 Tailscale 提供服务",
+    "Server: Server Channel": "服务端：更新通道",
+    "Server: Tailscale Control Server": "服务端：Tailscale 控制服务器",
+    "Server: Tailscale Tags": "服务端：Tailscale 标签",
+    "Serving over Tailscale.": "正在通过 Tailscale 提供服务。",
+    "Session": "会话",
+    "Session Close": "关闭会话",
+    "Session Close Others": "关闭其他会话",
+    "Session Collapse": "折叠会话",
+    "Session Collapse Others": "折叠其他会话",
+    "Session Expand": "展开会话",
+    "Session Move": "移动会话",
+    "Session New": "新建会话",
+    "Session New On Host Picker": "在主机上新建会话",
+    "Session Next": "下一个会话",
+    "Session Picker": "切换会话",
+    "Session Prev": "上一个会话",
+    "Session Refresh": "刷新会话",
+    "Session Rename": "重命名会话",
+    "Session Rename Prompt": "重命名会话",
+    "Session Restore Name": "恢复会话原名",
+    "Session Switch": "切换会话",
+    "Session Undo Close": "撤销关闭",
+    "Sessions": "会话",
+    "Set Shortcut": "设置快捷键",
+    "Set Up Now…": "立即配置…",
+    "Sets the size of host, session and tab titles in the sidebar.": "设置侧边栏中主机、会话和标签页标题的字号。",
+    "Sets the space below terminal text, and above it when pane headers are hidden.": "设置终端文本下方的留白；当窗格标题栏隐藏时，也应用于上方。",
+    "Sets the space to the left and right of terminal text.": "设置终端文本左右两侧的留白。",
+    "Settings": "设置",
+    "Settings Show": "打开设置",
+    "Settings will be grouped into sections.": "设置项将按分组进行显示。",
+    "Settings...": "设置…",
+    "Settings…": "设置…",
+    "Setup": "安装与设置",
+    "Setup Options": "安装选项",
+    "Shadow": "阴影",
+    "Shadow Color": "阴影颜色",
+    "Shape of the terminal cursor.": "设置终端光标的形状。",
+    "Shell icon theme": "Shell 图标主题",
+    "Shells": "命令行",
+    "Shells List": "列出所有 Shell",
+    "Shells Reset": "重置 Shell 列表",
+    "Shells are already at their defaults": "Shell 列表已是默认设置",
+    "Shells are back to their defaults": "Shell 列表已恢复为默认设置",
+    "Shortcut Remove": "移除快捷键",
+    "Shortcut Revert": "还原快捷键",
+    "Shortcuts": "快捷键",
+    "Shortcuts Reset": "重置所有快捷键",
+    "Shortcuts: Activity": "快捷按钮：活动",
+    "Shortcuts: Command Palette": "快捷按钮：命令面板",
+    "Shortcuts: New Tab": "快捷按钮：新建标签页",
+    "Shortcuts: Switch Session": "快捷按钮：切换会话",
+    "Show": "显示",
+    "Show Activity": "显示活动",
+    "Show All Tabs": "显示全部标签页",
+    "Show Copy Paste Toasts": "显示复制/粘贴提示",
+    "Show Details": "显示详情",
+    "Show Floating Window": "显示浮动窗口",
+    "Show Floating Windows": "显示所有浮动窗口",
+    "Show Less": "收起",
+    "Show More": "显示更多",
+    "Show Next Tab": "切换到下一个标签页",
+    "Show Original in File Explorer": "在文件资源管理器中显示原文件",
+    "Show Previous Tab": "切换到上一个标签页",
+    "Show Rex in Explorer": "在文件资源管理器中显示 Rex",
+    "Show Rex in the notification area while the server is running.": "服务端运行时在系统通知区域（托盘）显示 Rex 图标。",
+    "Show Tab Close On Hover": "悬停时才显示标签页关闭按钮",
+    "Show Tiled Redraw Regions": "高亮显示分块重绘区域",
+    "Show Tray Icon": "显示系统托盘图标",
+    "Show Window": "显示窗口",
+    "Show Window Controls": "显示窗口控制按钮",
+    "Show a Command Palette button next to the menu in the header.": "在顶部栏菜单按钮旁显示“命令面板”按钮。",
+    "Show a New Tab button in the header when tabs are on the side.": "标签栏位于侧边时，在顶部栏显示“新建标签页”按钮。",
+    "Show a button in the header that opens the session switcher.": "在顶部栏显示用于打开会话切换器的按钮。",
+    "Show a button in the header that toggles Activity.": "在顶部栏显示用于切换活动面板的按钮。",
+    "Show a toast when text is copied from or pasted into the terminal.": "从终端复制或向终端粘贴文本时显示轻提示。",
+    "Show all fonts": "显示所有已安装字体",
+    "Show cursor shader bounds": "显示光标特效边界框",
+    "Show cursor trail in inputs": "在输入框中显示光标拖影",
+    "Show developer settings in the command palette.": "在命令面板中显示开发者相关设置。",
+    "Show in Editor": "在编辑器中打开",
+    "Show in Folder": "在文件夹中显示",
+    "Show key sequence hints": "显示按键序列提示",
+    "Show menu safe triangles": "显示菜单安全三角区",
+    "Show on Hover": "悬停时显示",
+    "Show system notifications": "显示系统通知",
+    "Show tab icons": "显示标签页图标",
+    "Show tab shortcuts while holding modifiers": "按住修饰键时显示标签页快捷键",
+    "Show tabs above the terminal, in a sidebar on the left or right, or below the terminal.": "选择将标签页显示在终端上方、左侧/右侧边栏或终端下方。",
+    "Show the Close Pane button in pane headers.": "在窗格标题栏中显示“关闭窗格”按钮。",
+    "Show the Float Pane button in pane headers.": "在窗格标题栏中显示“浮动窗格”按钮。",
+    "Show the Maximize Pane button in pane headers. A maximized pane always shows its restore button.": "在窗格标题栏中显示“最大化窗格”按钮。已最大化的窗格始终显示恢复按钮。",
+    "Show the Minimize button in floating pane headers.": "在浮动窗格标题栏中显示“最小化”按钮。",
+    "Show the Split Down button in pane headers.": "在窗格标题栏中显示“向下拆分”按钮。",
+    "Show the Split Right button in pane headers.": "在窗格标题栏中显示“向右拆分”按钮。",
+    "Show the minimize, maximize and close buttons in the titlebar. When they're hidden, use Alt+F4 or the taskbar to close or minimize the window.": "在标题栏中显示最小化、最大化和关闭按钮。隐藏后可使用 Alt+F4 或任务栏来关闭或最小化窗口。",
+    "Show the running program and its directory instead of titles that shells set. Titles that programs set for themselves, and names you give tabs, still appear.": "优先显示正在运行的程序及其工作目录，而非 Shell 上报的标题。程序主动设置的标题与你手动命名的标签页仍会保留。",
+    "Shows Rex from any app, or hides it when it's in front.": "在任意应用中唤出 Rex 窗口，若已在前台则隐藏。",
+    "Shows a toolbar that's hidden or shows on hover for a few seconds.": "将已隐藏或悬停显示的工具栏临时展示数秒。",
+    "Shows the focused pane's header for a few seconds when pane headers show on hover or are hidden.": "当窗格标题栏处于隐藏或悬停显示模式时，临时显示当前窗格标题栏数秒。",
+    "Side By Side": "并排",
+    "Sidebar": "侧边栏",
+    "Sidebar Text Size": "侧边栏文字大小",
+    "Sidebar Toggle": "切换侧边栏",
+    "Sign In": "登录",
+    "Sign In to Tailscale": "登录 Tailscale",
+    "Sign In...": "登录…",
+    "Sign In…": "登录…",
+    "Sign Out": "退出登录",
+    "Sign Out...": "退出登录…",
+    "Sign in to Tailscale": "登录 Tailscale",
+    "Sign in to Tailscale to start serving.": "登录 Tailscale 以开启服务。",
+    "Sign in to Tailscale…": "登录 Tailscale…",
+    "Sign out of Tailscale?": "确定退出 Tailscale 登录？",
+    "Signed in to Tailscale": "已登录 Tailscale",
+    "Signed out of Tailscale": "已退出 Tailscale",
+    "Signing Out…": "正在退出登录…",
+    "Signing out of Tailscale timed out. Rex hasn't confirmed that the saved login was removed. Try restarting the Rex server.": "退出 Tailscale 超时，Rex 尚未确认已移除本地登录信息，请尝试重启 Rex 服务端。",
+    "Signing out of Tailscale…": "正在退出 Tailscale…",
+    "Signing out…": "正在退出登录…",
+    "Simulate: Crash": "模拟：崩溃",
+    "Simulate: Long Toast Text": "模拟：长提示文本",
+    "Simulate: Update Available": "模拟：有可用更新",
+    "Simulate: Update Installed": "模拟：更新已安装",
+    "Skip": "跳过",
+    "Skip for now": "暂时跳过",
+    "Skip installing for now": "暂时跳过安装",
+    "Skip migration": "跳过迁移",
+    "Slow": "慢",
+    "Small": "小",
+    "Smooth scrolling": "平滑滚动",
+    "Snapshot": "快照版",
+    "Snapshot:": "快照版：",
+    "Software": "软件渲染",
+    "Sort": "排序",
+    "Sound Volume": "全局音量",
+    "Sound played when a program in a background tab fails.": "后台标签页中的程序出错时播放的提示音。",
+    "Sound played when a program in a background tab finishes.": "后台标签页中的程序完成时播放的提示音。",
+    "Sound played when a program in a background tab needs input.": "后台标签页中的程序等待输入时播放的提示音。",
+    "Sound played when a program in a background tab starts working.": "后台标签页中的程序开始运行时播放的提示音。",
+    "Sounds: Disable All Sounds": "声音：禁用所有提示音",
+    "Sounds: Sound Volume": "声音：全局音量",
+    "Sounds: Status Change: Blocked": "声音：状态变为等待输入",
+    "Sounds: Status Change: Done": "声音：状态变为已完成",
+    "Sounds: Status Change: Error": "声音：状态变为出错",
+    "Sounds: Status Change: Working": "声音：状态变为运行中",
+    "Sounds: Terminal Bell": "声音：终端响铃",
+    "Space around and between panes when the pane style is Comfortable.": "窗格样式为“舒适”时，窗格周围及彼此之间的间距。",
+    "Space between the scrollbar and the edge of its track in pixels.": "滚动条滑块与轨道边缘之间的间距（像素）。",
+    "Split Down": "向下拆分",
+    "Split Left": "向左拆分",
+    "Split Pane": "拆分窗格",
+    "Split Pane Down": "向下拆分窗格",
+    "Split Pane Left": "向左拆分窗格",
+    "Split Pane Right": "向右拆分窗格",
+    "Split Pane Up": "向上拆分窗格",
+    "Split Right": "向右拆分",
+    "Split Top": "向上拆分",
+    "Split pane": "拆分窗格",
+    "Stable": "稳定版",
+    "Stable:": "稳定版：",
+    "Stable: Releases for everyone. Not available yet. Preview: Tagged builds for testers. Snapshot: Bleeding edge. Every commit that passes CI, so expect some instability.": "稳定版：面向所有用户的正式版本（暂未发布）。预览版：面向测试人员的标记版本。快照版：前沿构建，每次通过 CI 的提交都会发布，可能存在不稳定。",
+    "Stacked": "堆叠",
+    "Start": "启动",
+    "Start At Login Toggle": "切换开机自启",
+    "Start Rex at Login": "开机登录时自动启动 Rex",
+    "Start Server": "启动服务端",
+    "Start Using Rex": "开始使用 Rex",
+    "Start the Rex Server to sign in.": "请先启动 Rex 服务端再登录。",
+    "Starting Tailscale": "正在启动 Tailscale",
+    "Starting…": "正在启动…",
+    "Startup Command": "启动命令",
+    "Startup command": "启动命令",
+    "Status": "状态",
+    "Status Change: Blocked": "状态变为等待输入",
+    "Status Change: Done": "状态变为已完成",
+    "Status Change: Error": "状态变为出错",
+    "Status Change: Working": "状态变为运行中",
+    "Status:": "状态：",
+    "Stop": "停止",
+    "Stop All": "全部停止",
+    "Stop Server": "停止服务端",
+    "Stop Server...": "停止服务端…",
+    "Stop the Rex server?": "确定停止 Rex 服务端？",
+    "Stopped": "已停止",
+    "Stopping…": "正在停止…",
+    "Strong": "强烈",
+    "Styling": "样式",
+    "Submit": "提交",
+    "Subtle": "柔和",
+    "Success": "成功",
+    "Surface": "表面",
+    "Surface Hover": "表面悬停",
+    "Swap Copy Mode Selection Ends": "交换复制模式选区端点",
+    "Sweep": "扫描",
+    "Switch Appearance Mode": "切换外观模式",
+    "Switch Host": "切换主机",
+    "Switch Host...": "切换主机…",
+    "Switch Session": "切换会话",
+    "Switch Session...": "切换会话…",
+    "Switch Tab": "切换标签页",
+    "Switch Tab…": "切换标签页…",
+    "Switch session": "切换会话",
+    "Switch to host...": "切换到主机…",
+    "Sync frames to the display's refresh rate.": "将渲染帧率与显示器刷新率同步。",
+    "System": "跟随系统",
+    "System Accent": "系统强调色",
+    "System Notifications": "系统通知",
+    "Tab": "标签页",
+    "Tab Close": "关闭标签页",
+    "Tab Close Others": "关闭其他标签页",
+    "Tab Goto": "跳转到标签页",
+    "Tab Move Backward": "向前移动标签页",
+    "Tab Move Forward": "向后移动标签页",
+    "Tab Move To New Window": "将标签页移至新窗口",
+    "Tab Move To Next Session": "将标签页移至下一个会话",
+    "Tab Move To Previous Session": "将标签页移至上一个会话",
+    "Tab Move To Session": "将标签页移至会话",
+    "Tab Move To Session Picker": "将标签页移至会话",
+    "Tab Mute Toggle": "切换标签页静音",
+    "Tab New": "新建标签页",
+    "Tab New In Folder": "在文件夹中新建标签页",
+    "Tab New Shell": "新建标签页（Shell）",
+    "Tab Next": "下一个标签页",
+    "Tab Picker": "切换标签页",
+    "Tab Placement": "标签栏位置",
+    "Tab Placement Set": "设置标签栏位置",
+    "Tab Prev": "上一个标签页",
+    "Tab Rename": "重命名标签页",
+    "Tab Rename Prompt": "重命名标签页",
+    "Tab Restore Name": "恢复标签页原名",
+    "Tab Select": "选择标签页",
+    "Tab Select Last": "跳转到最后一个标签页",
+    "Tab Style Toggle": "切换标签页样式",
+    "Tab Swap": "交换标签页",
+    "Tab shortcut delay": "标签页快捷键显示延迟",
+    "Tabs": "标签页",
+    "Tabs Above": "标签栏在上方",
+    "Tabs Below": "标签栏在下方",
+    "Tabs on Left Side": "标签栏在左侧",
+    "Tabs on Right Side": "标签栏在右侧",
+    "Tagged builds for testers.": "面向测试人员的标记版本。",
+    "Tagged devices have no owner. Your tailnet's policy decides who can connect.": "带标签的设备没有所有者，由你的 Tailnet 策略决定允许谁连接。",
+    "Tags": "标签",
+    "Tailnet": "Tailnet",
+    "Tailscale": "Tailscale",
+    "Tailscale Control Server": "Tailscale 控制服务器",
+    "Tailscale Copy URL": "Tailscale：复制访问链接",
+    "Tailscale Pair Device": "Tailscale：通过二维码配对设备",
+    "Tailscale Sign Out": "退出 Tailscale 登录",
+    "Tailscale Tags": "Tailscale 标签",
+    "Tailscale Unavailable": "Tailscale 不可用",
+    "Tailscale is taking longer than usual. You can keep waiting or cancel.": "Tailscale 响应较慢，你可以继续等待或取消。",
+    "Tailscale isn't available in this version of Rex.": "当前版本的 Rex 不支持 Tailscale。",
+    "Tailscale needs you to sign in. Open Settings > Server to sign in": "Tailscale 需要登录，请前往“设置 > 服务端”进行登录。",
+    "Tailscale:": "Tailscale：",
+    "Tailscale: Copy URL": "Tailscale：复制访问链接",
+    "Tailscale: Pair Device with QR Code": "Tailscale：通过二维码配对设备",
+    "Take a moment to customize Rex's appearance, set up permissions, and optionally migrate your own configuration.": "花一点时间自定义 Rex 的外观、配置权限，并按需迁移你原有的配置。",
+    "Taking longer than usual. If you've finished in your browser, Rex is still waiting for Tailscale to confirm.": "耗时比平时更长。如果你已在浏览器中完成操作，Rex 仍在等待 Tailscale 确认。",
+    "Tap": "轻击",
+    "Terminal": "终端",
+    "Terminal Bell": "终端响铃",
+    "Terminal Clear": "清空终端",
+    "Terminal Copy": "从终端复制",
+    "Terminal Find": "查找",
+    "Terminal Find Next": "查找下一个",
+    "Terminal Find Previous": "查找上一个",
+    "Terminal Paste": "粘贴到终端",
+    "Terminal Prompt Next": "跳转到下一个提示符",
+    "Terminal Prompt Previous": "跳转到上一个提示符",
+    "Terminal Raw Input Toggle": "切换原始输入模式",
+    "Terminal Reset": "重置终端",
+    "Terminal Scroll Bottom": "滚动到底部",
+    "Terminal Scroll Lines": "按行滚动",
+    "Terminal Scroll Page Down": "向下翻页",
+    "Terminal Scroll Page Up": "向上翻页",
+    "Terminal Scroll Pages": "按页滚动",
+    "Terminal Scroll Top": "滚动到顶部",
+    "Terminal Select All": "全选终端内容",
+    "Terminal Send Next Key": "将下一个按键直接发送至终端",
+    "Terminal font family": "终端字体",
+    "Terminal font size in points.": "终端字体大小（磅 / pt）。",
+    "Terminal notifications": "终端通知",
+    "Test crash from the command palette": "从命令面板触发测试崩溃",
+    "Text": "文本色",
+    "Text Align": "文本对齐",
+    "Text Color": "文本颜色",
+    "That host isn't saved anymore.": "该主机已不在保存列表中。",
+    "That session is gone": "该会话已不存在",
+    "The IPv6 address is missing its closing bracket.": "IPv6 地址缺少右方括号。",
+    "The Rex server runs as a Windows service. Disable Install Rex Server as a System Service in Settings to stop it": "Rex 服务端正作为 Windows 服务运行。请在设置中关闭“将 Rex 服务端安装为系统服务”后再停止。",
+    "The Rex server runs as a Windows service. Restart it from Services": "Rex 服务端正作为 Windows 服务运行，请从“服务”管理器中重启。",
+    "The Rex server was updated after the running server started.": "Rex 服务端在当前实例启动后已更新。",
+    "The SSH helper couldn’t start: no pipe for its input.": "SSH 辅助进程无法启动：缺少输入管道。",
+    "The SSH helper couldn’t start: no pipe for its output.": "SSH 辅助进程无法启动：缺少输出管道。",
+    "The SSH helper stopped.": "SSH 辅助进程已停止。",
+    "The Tailscale control server in config.ini isn't valid. Use an http or https URL, like https://control.example.com.": "config.ini 中的 Tailscale 控制服务器无效，请使用 http 或 https 链接（如 https://control.example.com）。",
+    "The Tailscale request timed out. Try again.": "Tailscale 请求超时，请重试。",
+    "The Tailscale tags in config.ini aren't valid. Use tags like tag:name, separated by commas or spaces.": "config.ini 中的 Tailscale 标签无效，请使用 tag:name 格式，以逗号或空格分隔。",
+    "The address can't contain spaces.": "地址不能包含空格。",
+    "The address can't include a password.": "地址不能包含密码。",
+    "The address can't include a query or fragment.": "地址不能包含查询参数或片段。",
+    "The address can't include a user name or password.": "地址不能包含用户名或密码。",
+    "The address is missing a host name.": "地址缺少主机名。",
+    "The address is not valid.": "地址无效。",
+    "The address must start with ssh://.": "地址必须以 ssh:// 开头。",
+    "The config file is already formatted": "配置文件已处于格式化状态",
+    "The connection to the server was interrupted.": "与服务端的连接已中断。",
+    "The corner minimized floating windows line up in. Drag one to move them to another corner.": "最小化的浮动窗口停靠排列的角落，也可直接拖动其移至其他角落。",
+    "The download doesn't match the release, so it was thrown away.": "下载文件与发行版校验不匹配，已丢弃。",
+    "The folder new sessions start in. New tabs and splits start in the source pane's folder. A folder that doesn't exist on a host, such as a remote one, falls back to that host's home folder.": "新建会话默认打开的目录。新建标签页与拆分窗格将沿用源窗格目录；若目标主机（如远程主机）不存在该目录，则回退至其主目录。",
+    "The host didn't send the file.": "主机未发送该文件。",
+    "The most frames Rex draws per second, at least 30. 0 matches the display's refresh rate.": "Rex 每秒绘制的最大帧数（最低 30），设为 0 则匹配显示器刷新率。",
+    "The multiplexer for all work.": "面向所有工作流的终端复用器。",
+    "The other server disconnected before it answered.": "对方服务端在响应前断开了连接。",
+    "The pane you were writing to has closed": "你正在写入的窗格已关闭",
+    "The path of a custom agent's socket or named pipe, such as \\\\.\\pipe\\openssh-ssh-agent. Used when SSH agent is Custom.": "自定义 SSH 代理的套接字或命名管道路径（如 \\\\.\\pipe\\openssh-ssh-agent）。仅当 SSH 代理设为“自定义”时生效。",
+    "The program to run and its arguments. Put quotes around paths with spaces.": "要运行的程序及其参数，含空格的路径请使用引号括起。",
+    "The release has no Windows archive for this computer.": "此发行版没有适用于本机的 Windows 安装包。",
+    "The release notes could not be loaded. Check your connection and try again.": "无法加载发行说明，请检查网络连接后重试。",
+    "The release service's answer could not be read.": "无法解析发布服务的响应。",
+    "The remote host is out of disk space.": "远程主机磁盘空间不足。",
+    "The remote host ran out of resources sending the file.": "远程主机在发送文件时资源不足。",
+    "The running Rex server is out of date.": "正在运行的 Rex 服务端版本过旧。",
+    "The selected agent will bring over any key bindings from other terminal applications like Windows Terminal and WezTerm, and programs like tmux. Themes, fonts, and other settings aren't currently migrated.": "所选智能体将从 Windows Terminal、WezTerm 等终端应用及 tmux 等工具迁移快捷键绑定。主题、字体与其他设置暂不支持自动迁移。",
+    "The server that comes with Rex.": "随 Rex 自带的服务端。",
+    "The terminal closed.": "终端已关闭。",
+    "The terminal refused the file. It may have changed while it was uploading.": "终端拒绝接收该文件，它可能在上传期间发生了变化。",
+    "The terminal refused to send the file.": "终端拒绝发送该文件。",
+    "The toolbar is already shown": "工具栏已处于显示状态",
+    "The update download was incomplete": "更新包下载不完整",
+    "The update signature mismatch": "更新包签名校验失败",
+    "The user name is empty.": "用户名为空。",
+    "Theme": "主题",
+    "Theme (dark mode)": "配色方案（深色模式）",
+    "Theme (light mode)": "配色方案（浅色模式）",
+    "Theme Accent": "主题强调色",
+    "Theme Apply": "应用主题",
+    "Theme Import": "导入主题文件",
+    "Theme Mode": "主题模式",
+    "Theme Picker": "切换主题",
+    "Theme Toggle": "切换浅色/深色主题",
+    "Theme name": "主题名称",
+    "Themes are matched to an appearance based on their background color.": "主题会根据其背景色自动匹配浅色或深色外观。",
+    "Then retry serving.": "然后重试开启服务。",
+    "There are no release notes for this version.": "此版本暂无发行说明。",
+    "There are no tabs.": "当前没有标签页。",
+    "There's no other session to move the tab to": "没有其他可移入的会话",
+    "There's no other tab to move the pane to": "没有其他可移入的标签页",
+    "This Computer": "此计算机",
+    "This channel has no releases yet.": "此更新通道暂无发行版本。",
+    "This computer leaves your tailnet. The next time you turn Tailscale on, you'll need to sign in again.": "此计算机将退出你的 Tailnet。下次开启 Tailscale 时需要重新登录。",
+    "This host can’t take attachments.": "此主机不支持接收附件。",
+    "This host's Rex server is too old to accept pasted files": "此主机的 Rex 服务端版本过旧，不支持粘贴文件",
+    "This host's Rex server is too old to accept uploads.": "此主机的 Rex 服务端版本过旧，不支持上传文件。",
+    "This host's Rex server is too old to copy files.": "此主机的 Rex 服务端版本过旧，不支持复制文件。",
+    "This host's Rex server is too old to forward ports": "此主机的 Rex 服务端版本过旧，不支持端口转发",
+    "This host's Rex server is too old to send files.": "此主机的 Rex 服务端版本过旧，不支持发送文件。",
+    "This link can't be opened": "无法打开此链接",
+    "This may take a moment.": "这可能需要一点时间。",
+    "This pane already has its own tab": "此窗格已独占一个标签页",
+    "This paste could run commands before you can review them. Paste it anyway?": "此剪贴板内容可能在你审阅前直接执行命令，仍要粘贴吗？",
+    "This removes the custom theme. If selected, Rex returns to the default theme.": "此操作将移除该自定义主题；若当前正在使用，Rex 将切回默认主题。",
+    "This removes the shells you added and puts the built-in ones back.": "此操作将移除你添加的自定义 Shell，并恢复内置 Shell。",
+    "This requires admin privileges.": "此操作需要管理员权限。",
+    "This server": "此服务端",
+    "This server is too old for this version of Rex.": "此服务端版本过旧，不兼容当前 Rex。",
+    "This server no longer works with this version of Rex. Update Rex first.": "此服务端已不再兼容当前版本的 Rex，请先更新 Rex。",
+    "This tab is open in another window.": "此标签页已在另一个窗口中打开。",
+    "Tighten or widen terminal character spacing. Use whole pixels such as -1, or a percentage such as -10%. 0 is the font's natural spacing.": "收紧或拉宽终端字符间距，支持整数像素（如 -1）或百分比（如 -10%），0 表示字体默认间距。",
+    "Time between cursor blinks in milliseconds when Blink speed is Custom.": "当闪烁速度设为“自定义”时，光标闪烁的时间间隔（毫秒）。",
+    "Timeout": "超时",
+    "Tint With Theme": "以主题色渲染整个界面",
+    "Tip:": "提示：",
+    "Titlebar": "标题栏",
+    "Titlebar Height Override": "自定义标题栏高度",
+    "Titlebar Mode": "标题栏模式",
+    "Titles": "标题",
+    "Toast Simulate": "模拟提示条",
+    "Toggle Activity": "切换活动面板",
+    "Toggle Adaptive Color Palette": "切换自适应配色方案",
+    "Toggle Developer Tools": "切换开发者工具",
+    "Toggle Full Screen": "切换全屏",
+    "Toggle Fullscreen": "切换全屏",
+    "Toggle Maximize Pane": "切换窗格最大化",
+    "Toggle Profiler": "切换性能分析器",
+    "Toggle Raw Input": "切换原始输入模式",
+    "Toggle Raw Input Mode": "切换原始输入模式",
+    "Toggle Sidebar": "切换侧边栏",
+    "Toggle Tab Style": "切换标签页样式",
+    "Toggle Theme": "切换浅色/深色主题",
+    "Toggle Visibility": "显示/隐藏窗口",
+    "Toolbar Behavior": "工具栏行为",
+    "Toolbar Reveal": "显示工具栏",
+    "Toolbar layout": "工具栏布局",
+    "Top": "顶部",
+    "Top Left": "左上角",
+    "Top Right": "右上角",
+    "Touch Your Security Key": "请轻触你的安全密钥",
+    "Transparent backgrounds need Windows 11": "窗口透明背景需要 Windows 11",
+    "Tree": "树形视图",
+    "Trust This Host?": "信任此主机？",
+    "Trust and Connect": "信任并连接",
+    "Try Again": "重试",
+    "Tuning": "微调",
+    "Turn On": "开启",
+    "Turn On Tailscale": "开启 Tailscale",
+    "Turn off all animations.": "关闭所有界面动画效果。",
+    "Turn off all sounds.": "静音并关闭所有提示音。",
+    "Turn off expensive effects like backdrop blur when Rex renders without a GPU.": "在无 GPU 硬件加速渲染时，自动关闭背景模糊等高开销特效。",
+    "Type Copy Mode Count": "输入复制模式重复次数",
+    "Type a command...": "输入命令…",
+    "Type a message": "输入消息",
+    "Typography": "字体排版",
+    "UI Font Family": "界面字体",
+    "UI Font Weight": "界面字重",
+    "UI Scale Factor": "界面缩放比例",
+    "UPDATED": "已更新",
+    "URL Protocol": "URL 协议",
+    "Unavailable with This Server": "当前服务端不支持",
+    "Unbound": "未绑定",
+    "Underline": "下划线",
+    "Undo": "撤销",
+    "Undo Close": "撤销关闭",
+    "Undo Close needs a newer Rex server. Update the server, then try again.": "“撤销关闭”需要更新版 Rex 服务端，请更新服务端后重试。",
+    "Undo Close reopens the pane, tab or session you closed": "“撤销关闭”可重新打开你刚关闭的窗格、标签页或会话",
+    "Undo Close time limit": "撤销关闭保留时长",
+    "Unfavorite Current Folder": "取消收藏当前文件夹",
+    "Ungroup": "取消分组",
+    "Uninstall": "卸载",
+    "Uninstall Rex?": "确定卸载 Rex？",
+    "Unknown": "未知",
+    "Unknown Edition": "未知版本",
+    "Unknown Server": "未知服务端",
+    "Unknown client": "未知客户端",
+    "Unlock": "解锁",
+    "Unmute Tab": "取消静音标签页",
+    "Unpin": "取消固定",
+    "Up to Date": "已是最新",
+    "Up to date": "已是最新",
+    "Update": "更新",
+    "Update Channel": "更新通道",
+    "Update Check": "检查更新",
+    "Update Install": "安装更新",
+    "Update Now": "立即更新",
+    "Update Restart": "重启以完成更新",
+    "Update Server...": "更新服务端…",
+    "Update Simulate": "模拟更新",
+    "Update available": "有可用更新",
+    "Update channel": "更新通道",
+    "Update installed. Your terminal tabs won't be lost": "更新已安装，你的终端标签页不会丢失",
+    "Update the Rex server?": "确定更新 Rex 服务端？",
+    "Updated the Rex server": "已更新 Rex 服务端",
+    "Updater configured": "更新程序已配置",
+    "Updates": "更新",
+    "Updates: Automatically Check for Updates": "更新：自动检查更新",
+    "Updates: Automatically Install Updates": "更新：自动安装更新",
+    "Updates: Download New Updates When Available": "更新：发现新版本时自动下载",
+    "Updating restarts the server and ends everything running in your sessions.": "更新会重启服务端，并终止所有会话中正在运行的程序。",
+    "Upgrade": "升级",
+    "Uploaded": "已上传",
+    "Uploading 1 file": "正在上传 1 个文件",
+    "Uploads": "文件上传",
+    "Url Open": "打开链接",
+    "Use 1–63 letters, numbers, or hyphens. The name can't begin or end with a hyphen.": "请使用 1–63 个字母、数字或连字符，且不能以连字符开头或结尾。",
+    "Use Backdrop Blur": "启用背景模糊",
+    "Use Bundled Server...": "使用内置服务端…",
+    "Use ClearType": "启用 ClearType 渲染",
+    "Use Native Context Menus": "使用系统原生右键菜单",
+    "Use Regular Expression": "使用正则表达式",
+    "Use Rex on iOS and iPadOS": "在 iOS 与 iPadOS 上使用 Rex",
+    "Use System Accent Color": "使用 Windows 系统强调色",
+    "Use Tiled Rendering": "启用分块渲染",
+    "Use Transparent Background": "启用窗口透明背景",
+    "Use Transparent Terminal Background": "启用终端透明背景",
+    "Use an http or https URL, like https://control.example.com.": "请使用 http 或 https 链接，例如 https://control.example.com。",
+    "Use as Portable App": "作为便携版使用",
+    "Use color for tab icons": "标签页图标使用彩色",
+    "Use faux bold and italic rendering for fonts without native styles.": "对缺少原生字重的字体使用合成粗体和斜体效果。",
+    "Use tags like tag:name. A name starts with a letter and uses only letters, numbers, or hyphens.": "请使用 tag:name 格式的标签，名称须以字母开头，仅含字母、数字或连字符。",
+    "Use terminal font": "使用终端字体",
+    "Use the Windows accent color for the accent and the terminal selection.": "使用 Windows 系统强调色作为界面强调色与终端选区颜色。",
+    "Use the color palette for the whole app, not just terminals.": "将所选配色方案应用于整个应用界面，而不仅限于终端区域。",
+    "Use the system's context menus instead of Rex's own.": "使用 Windows 系统原生右键菜单替代 Rex 内置菜单。",
+    "Use theme": "跟随主题",
+    "Use theme accent": "跟随主题强调色",
+    "Used to generate the Tailscale address.": "用于生成 Tailscale 访问地址。",
+    "User": "用户",
+    "User themes": "用户主题",
+    "Using another agent? Copy the prompt and run it any time, in a Rex terminal or any other.": "使用其他智能体？复制下方提示词，随时在 Rex 或任意终端中运行。",
+    "VISUAL": "可视选择",
+    "VISUAL BLOCK": "块选择",
+    "VISUAL LINE": "行选择",
+    "Verification code": "验证码",
+    "Verify Tiled Rendering": "校验分块渲染一致性",
+    "Version": "版本",
+    "Version Copy": "复制版本信息",
+    "Version:": "版本：",
+    "Video memory": "显存",
+    "View": "视图",
+    "View Activity...": "查看活动…",
+    "View Activity…": "查看活动…",
+    "View Logs": "查看日志",
+    "Visual mode": "可视模式",
+    "Volume for all sounds.": "调节所有提示音的全局音量。",
+    "WARP Software Renderer": "WARP 软件渲染器",
+    "WSL (Admin)": "WSL（管理员）",
+    "Waiting for Approval": "等待批准",
+    "Waiting for Rex Server to start.": "正在等待 Rex 服务端启动。",
+    "Waiting for a password": "等待输入密码",
+    "Waiting for an HTTPS certificate…": "正在等待 HTTPS 证书…",
+    "Waiting for an answer": "等待回复",
+    "Waiting for permission": "等待权限确认",
+    "Waiting for you": "等待你的操作",
+    "Waiting…": "等待中…",
+    "Warn Before Closing Tabs": "关闭运行中的标签页前警告",
+    "Warn before pasting": "粘贴可能执行的文本前警告",
+    "Warning": "警告",
+    "Warning:": "警告：",
+    "Warp": "跃迁",
+    "Weight of the UI font. 400 is regular.": "界面字体字重，400 为常规。",
+    "Weight of the terminal font. 400 is regular.": "终端字体字重，400 为常规。",
+    "Welcome": "欢迎",
+    "What new tabs on this computer open: the id of a shell from the list, or an executable and its arguments. Use quotes to group arguments. Leave empty for the default shell.": "本机新建标签页启动的程序：可填写列表中的 Shell ID，或可执行文件路径及参数（含空格请加引号），留空则使用默认 Shell。",
+    "What shows through a transparent background. Mica tints it with the desktop wallpaper. Acrylic blurs the windows behind it.": "透明背景后方透出的视觉材质。云母（Mica）会融入桌面壁纸色调；亚克力（Acrylic）会模糊后方窗口。",
+    "What's New": "更新内容",
+    "What's new": "更新内容",
+    "Where ssh finds keys for ssh:// hosts: the Windows agent, or a custom agent's socket.": "ssh 连接 ssh:// 主机时获取密钥的来源：Windows 内置代理或自定义代理套接字。",
+    "Which tab icons keep their colors. The rest are drawn in monochrome.": "设置哪些标签页图标保留彩色，其余图标将以单色绘制。",
+    "Which theme the palette is based on": "此配色方案所基于的主题",
+    "White": "白色",
+    "Whole Word": "全字匹配",
+    "Wider scrollbars with arrow buttons at each end.": "使用更宽且两端带有上下箭头按钮的传统滚动条。",
+    "Width": "宽度",
+    "Width of the scrollbar track in pixels.": "滚动条轨道的宽度（像素）。",
+    "Win32: Preferred GPU Driver": "Win32：首选 GPU 驱动",
+    "Window": "窗口",
+    "Window Backdrop": "窗口背景材质",
+    "Window Close": "关闭窗口",
+    "Window New": "新建窗口",
+    "Window Toggle Fullscreen": "切换全屏",
+    "Window Toggle Visibility": "显示/隐藏窗口",
+    "Windows is shutting down": "Windows 正在关机",
+    "With Ctrl+Enter, Enter starts a new line. With Enter, Shift+Enter starts a new line.": "选择 Ctrl+Enter 时，按 Enter 换行；选择 Enter 时，按 Shift+Enter 换行。",
+    "Working": "运行中",
+    "Works with this app": "与此应用完全兼容",
+    "Works, with limits": "兼容（部分功能受限）",
+    "Wrap Around": "循环查找",
+    "Write in the terminal's font and size instead of the interface font.": "在撰写输入框中使用终端字体与字号，而非界面字体。",
+    "Writes a message over several lines, then pastes it into the terminal and presses Return.": "在多行输入框中编写消息，然后粘贴到终端并自动按回车发送。",
+    "Writes the window's UI tree to a text file.": "将当前窗口的 UI 树导出到文本文件。",
+    "Writes the window's app state to a text file.": "将当前窗口的应用状态导出到文本文件。",
+    "Yank Copy Mode Selection": "复制模式：复制选区",
+    "Yank to End of Line in Copy Mode": "复制模式：复制到行尾",
+    "Yellow": "黄色",
+    "Yes": "是",
+    "You can bring it back later with Reset.": "你之后可以通过“重置”将其恢复。",
+    "You canceled a question from ssh, so Rex stopped connecting.": "你取消了 ssh 的验证提示，Rex 已停止连接。",
+    "You don't have permission to view this folder": "你没有权限查看此文件夹",
+    "You'd have to add it again to get it back.": "如需恢复，你需要重新添加。",
+    "You're all set": "全部准备就绪",
+    "Your agents can fully drive Rex.": "你的智能体已可全面操控 Rex。",
+    "Your config is migrated": "你的配置已迁移完成",
+    "Your custom theme will be deleted. This cannot be undone.": "你的自定义主题将被永久删除，此操作无法撤销。",
+    "Your other device needs to be on the same tailnet.": "你的另一台设备需要位于同一个 Tailnet 中。",
+    "Zoom In": "放大界面",
+    "Zoom Out": "缩小界面",
+    "Zoom Pane": "缩放窗格",
+    "a different stream answered": "收到来自其他数据流的响应",
+    "a resumed program gets back the environment variables it started with": "恢复的程序会还原启动时的环境变量",
+    "a retried request doesn't create a session, tab or pane twice": "重试请求不会重复创建会话、标签页或窗格",
+    "a tab can move to another session with its programs still running": "标签页可在程序保持运行的同时移至其他会话",
+    "a tunnel can be the SSH agent for the terminals in its session": "隧道可作为所属会话内终端的 SSH 代理",
+    "a zoomed pane stays zoomed behind a floating pane that has focus": "聚焦浮动窗格时，后方已缩放的窗格仍保持缩放状态",
+    "actions from the config file can ask you a question": "配置文件中的动作可向你弹出交互提问",
+    "an event too large to send is dropped instead of closing the connection": "过大的事件会被丢弃而非直接断开连接",
+    "another client": "另一个客户端",
+    "built-in Tailscale can connect this computer's apps to tailnet devices": "内置 Tailscale 可让本机应用连接至 Tailnet 设备",
+    "click to retry": "点击重试",
+    "could not decompress the embedded server": "无法解压内置服务端",
+    "could not find a Rex session to attach to": "找不到可附加的 Rex 会话",
+    "could not find the local app data folder": "找不到本地应用数据文件夹",
+    "could not start libcurl": "无法启动 libcurl",
+    "couldn't create the request": "无法创建请求",
+    "couldn't start WinHTTP": "无法启动 WinHTTP",
+    "dark mode": "深色模式",
+    "days": "天",
+    "default": "默认",
+    "devices can pair with the server through a link, with no account": "设备可通过链接与服务端配对，无需账户",
+    "embedded server failed its checksum": "内置服务端校验和验证失败",
+    "embedded server zip is corrupt": "内置服务端压缩包已损坏",
+    "embedded server zip uses an unsupported compression method": "内置服务端压缩包使用了不支持的压缩方式",
+    "focus history can step back through the panes you focused": "焦点历史支持逐步回退到之前聚焦的窗格",
+    "fs blocks copy folders of files to and from the host": "文件系统块支持与主机之间复制整个文件夹",
+    "hours": "小时",
+    "just now": "刚刚",
+    "light mode": "浅色模式",
+    "lost the connection while loading this terminal, trying again": "加载此终端时连接中断，正在重试",
+    "minutes": "分钟",
+    "no shortcut": "无快捷键",
+    "only https links can be downloaded": "仅支持下载 https 链接",
+    "programs that don't report themselves, such as ssh, can resume after a restart": "不会主动上报状态的程序（如 ssh）在重启后仍可恢复",
+    "seconds": "秒",
+    "server.status lists every listener and how it admits callers": "server.status 会列出所有监听器及其准入方式",
+    "ssh asked something Rex doesn’t recognize.": "ssh 提出了 Rex 无法识别的交互提示。",
+    "ssh-agent keeps the key unlocked until you log out.": "ssh-agent 会在你注销系统前保持该密钥处于解锁状态。",
+    "terminal blocks list the TCP ports their programs listen on": "终端块会列出程序监听的 TCP 端口",
+    "terminal blocks list the commands that resume their programs after a restart": "终端块会列出重启后用于恢复程序的命令",
+    "terminal blocks say when those ports change": "终端块会在端口变化时实时通知",
+    "terminal blocks serve files for download with download_begin": "终端块支持通过 download_begin 提供文件下载",
+    "the Rex server is busy and has no free connections": "Rex 服务端繁忙，没有可用连接",
+    "the download has no rex.exe in it": "下载的压缩包中不包含 rex.exe",
+    "the server builds the command that resumes a program after a restart": "由服务端构建重启后用于恢复程序的命令",
+    "the server did not accept the Rex protocol": "服务端未接受 Rex 协议",
+    "this window": "当前窗口",
+    "tunnel blocks can listen on and connect to Unix sockets": "隧道块支持监听和连接 Unix 套接字",
+    "tunnel blocks forward TCP connections over data streams": "隧道块支持通过数据流转发 TCP 连接",
+    "unknown error": "未知错误",
+    "unread must be true or false.": "unread 必须为 true 或 false。",
+    "url is required.": "URL 为必填项。",
+    "user presence": "用户在线状态",
+    "value is required.": "此项为必填项。",
+    "value must be true or false.": "值必须为 true 或 false。",
+    "you can choose how long a closed pane, tab or session can be reopened": "可自定义已关闭窗格、标签页或会话的可恢复时长"
+  },
+  "patterns": [
+    [
+      "Copy Config File Path: {0}",
+      "复制配置文件路径：{0}"
+    ],
+    [
+      "You trusted a different key for {0} before. That can happen when another computer reuses the address, but it can also mean someone is intercepting the connection.",
+      "你此前为 {0} 信任了另一个密钥。这可能是由于其他计算机复用了该地址，也可能意味着有人正在拦截连接。"
+    ],
+    [
+      "This server is older than Rex expects. Together they use API revision {0}, so some newer features don't work.",
+      "此服务端版本低于 Rex 预期。当前协商使用 API 修订版 {0}，部分新功能将不可用。"
+    ],
+    [
+      "Rex Server is older than this app needs: it speaks API revision {0} and the app needs {1}.",
+      "Rex 服务端版本低于当前应用要求：服务端支持 API 修订版 {0}，而应用需要修订版 {1}。"
+    ],
+    [
+      "Tailscale assigned {0} for your address. The address may differ to keep it unique.",
+      "Tailscale 已为你分配地址 {0}。为保持唯一性，实际地址可能有所不同。"
+    ],
+    [
+      "Rex Server {0} is older than Rex expects, so these features don't work with it.",
+      "Rex 服务端 {0} 版本低于 Rex 预期，因此以下功能暂不可用。"
+    ],
+    [
+      "Couldn't replace the installed copy of Rex (error {0}). Close it and try again.",
+      "无法替换已安装的 Rex（错误 {0}），请关闭它后重试。"
+    ],
+    [
+      "These keys aren't used by Rex and will be removed from your config file: {0}",
+      "以下键未被 Rex 使用，将从配置文件中移除：{0}"
+    ],
+    [
+      "\"{0}\" wasn't opened, because opening it could run its code on this PC.",
+      "未打开“{0}”，因为打开它可能会在此电脑上执行代码。"
+    ],
+    [
+      "Rex Server {0} did not start, so Rex went back to the bundled server.",
+      "Rex 服务端 {0} 未能启动，Rex 已切回内置服务端。"
+    ],
+    [
+      "\"{0}\" wasn't opened, because opening it could run its code on this PC",
+      "未打开“{0}”，因为打开它可能会在此电脑上执行代码"
+    ],
+    [
+      "All {0} of your custom themes will be deleted. This cannot be undone.",
+      "你的全部 {0} 个自定义主题将被删除，此操作无法撤销。"
+    ],
+    [
+      "Couldn't restart {0}. Close it and open it again to finish updating.",
+      "无法重启 {0}，请手动关闭并重新打开以完成更新。"
+    ],
+    [
+      "Couldn't import theme. The theme is missing valid colors for: {0}.",
+      "无法导入主题，缺少以下有效颜色：{0}。"
+    ],
+    [
+      "could not reach the server through Rex's built-in Tailscale: {0}",
+      "无法通过 Rex 内置 Tailscale 连接到服务端：{0}"
+    ],
+    [
+      "the server answered HTTP {0} instead of upgrading to a WebSocket",
+      "服务端返回了 HTTP {0}，未能升级为 WebSocket"
+    ],
+    [
+      "Couldn't connect to {0}: rex wasn't found on the remote host. {1}",
+      "无法连接到 {0}：远程主机上未找到 rex。{1}"
+    ],
+    [
+      "Rex exceeded the negotiated WebSocket message size ({#0} bytes)",
+      "Rex 超出了协商的 WebSocket 消息大小上限（{#0} 字节）"
+    ],
+    [
+      "Couldn't reach {0} yet. Rex will switch to it once it connects",
+      "暂时无法连接到 {0}，连接成功后 Rex 将自动切换过去"
+    ],
+    [
+      "to must be a copy mode motion such as word_forward, not \"{0}\".",
+      "to 必须是复制模式移动动作（如 word_forward），不能是“{0}”。"
+    ],
+    [
+      "This removes {0} from this computer and stops the Rex server.",
+      "此操作将从此计算机移除 {0} 并停止 Rex 服务端。"
+    ],
+    [
+      "The Rex server on this computer. The focused tab is on {0}.",
+      "本机的 Rex 服务端。当前聚焦的标签页位于 {0}。"
+    ],
+    [
+      "Check that ssh can log in to {0} on its own, then retry.",
+      "请确认 ssh 可独立登录 {0}，然后重试。"
+    ],
+    [
+      "Move {0} out of Downloads to use it as a portable app",
+      "请将 {0} 移出“下载”文件夹以作为便携版使用"
+    ],
+    [
+      "direction must be right, down, left or up, not \"{0}\".",
+      "方向必须是 right、down、left 或 up，不能是“{0}”。"
+    ],
+    [
+      "Check that ssh can reach {0} on its own, then retry.",
+      "请确认 ssh 可独立访问 {0}，然后重试。"
+    ],
+    [
+      "\"{0}\" is this computer, which can't be disconnected.",
+      "“{0}” 是此计算机，无法断开连接。"
+    ],
+    [
+      "This closes {0} on {1} and stops all running programs.",
+      "此操作将关闭 {1} 上的 {0} 并终止所有正在运行的程序。"
+    ],
+    [
+      "Tap \"Pair via QR Code\" in {0} on your other device.",
+      "请在另一台设备的 {0} 中点击“通过二维码配对”。"
+    ],
+    [
+      "Rex sent a WebSocket frame with unknown opcode {#0}",
+      "Rex 发送了包含未知操作码 {#0} 的 WebSocket 帧"
+    ],
+    [
+      "Couldn't add \"Open in {0}\" to the right-click menu",
+      "无法将“在 {0} 中打开”添加到右键菜单"
+    ],
+    [
+      "Couldn't move the running copy of Rex (error {0})",
+      "无法移动正在运行的 Rex（错误 {0}）"
+    ],
+    [
+      "direction must be backward or forward, not \"{0}\".",
+      "方向必须是 backward 或 forward，不能是“{0}”。"
+    ],
+    [
+      "direction must be forward or backward, not \"{0}\".",
+      "方向必须是 forward 或 backward，不能是“{0}”。"
+    ],
+    [
+      "The SSH helper couldn't start: could not run {0}",
+      "SSH 辅助进程无法启动：无法运行 {0}"
+    ],
+    [
+      "Rex will verify the caller is signed in as {0}.",
+      "Rex 将验证连接方是否已以 {0} 身份登录。"
+    ],
+    [
+      "Couldn't start Rex as administrator (error {0})",
+      "无法以管理员身份启动 Rex（错误 {0}）"
+    ],
+    [
+      "There's no mode \"{0}\". Bind a key in it first.",
+      "不存在模式“{0}”，请先在其中绑定快捷键。"
+    ],
+    [
+      "direction must be same or opposite, not \"{0}\".",
+      "方向必须是 same 或 opposite，不能是“{0}”。"
+    ],
+    [
+      "mode must be light, dark or toggle, not \"{0}\".",
+      "模式必须是 light、dark 或 toggle，不能是“{0}”。"
+    ],
+    [
+      "This is the newest server on the {0} channel.",
+      "这已是{0}通道上的最新服务端。"
+    ],
+    [
+      "the download from {0} is larger than expected",
+      "来自 {0} 的下载文件超出预期大小"
+    ],
+    [
+      "Removed {0} unknown keys from the config file",
+      "已从配置文件中移除 {0} 个未知键"
+    ],
+    [
+      "There's no session \"{0}\" on a connected host.",
+      "已连接的主机上不存在会话“{0}”。"
+    ],
+    [
+      "no Rex server is running ({0} does not exist)",
+      "没有正在运行的 Rex 服务端（{0} 不存在）"
+    ],
+    [
+      "Removed 1 unknown key from the config file",
+      "已从配置文件中移除 1 个未知键"
+    ],
+    [
+      "Couldn't put the update in place (error {0})",
+      "无法就地替换更新文件（错误 {0}）"
+    ],
+    [
+      "\"{0}\" is a special file and can't be copied.",
+      "“{0}”是特殊文件，无法复制。"
+    ],
+    [
+      "mode must be char, line or block, not \"{0}\".",
+      "模式必须是 char、line 或 block，不能是“{0}”。"
+    ],
+    [
+      "connection closed during upgrade (error {0})",
+      "升级期间连接已关闭（错误 {0}）"
+    ],
+    [
+      "the server chose protocol \"{0}\" instead of {1}",
+      "服务端选择了协议“{0}”而非 {1}"
+    ],
+    [
+      "Make sure Rex can start on {0}, then retry.",
+      "请确保 Rex 可在 {0} 上启动，然后重试。"
+    ],
+    [
+      "Raw input mode on. Press {0} to turn it off",
+      "原始输入模式已开启，按 {0} 关闭"
+    ],
+    [
+      "Rex as administrator failed (exit code {0})",
+      "以管理员身份运行 Rex 失败（退出码 {0}）"
+    ],
+    [
+      "something holds {0} and does not let you in",
+      "其他进程正占用 {0}，拒绝访问"
+    ],
+    [
+      "\"{0}\" isn't a key binding, such as ctrl+u.",
+      "“{0}”不是有效的按键绑定（例如 ctrl+u）。"
+    ],
+    [
+      "could not send upgrade request (error {0})",
+      "无法发送升级请求（错误 {0}）"
+    ],
+    [
+      "Check that ssh can reach {0}, then retry.",
+      "请确认 ssh 可访问 {0}，然后重试。"
+    ],
+    [
+      "Could not connect to {0}. Reconnecting...",
+      "无法连接到 {0}，正在重连…"
+    ],
+    [
+      "The host ended the download (status {0}).",
+      "主机终止了下载（状态码 {0}）。"
+    ],
+    [
+      "A message can have up to {0} attachments.",
+      "每条消息最多可包含 {0} 个附件。"
+    ],
+    [
+      "path must be an absolute path, not \"{0}\".",
+      "路径必须是绝对路径，不能是“{0}”。"
+    ],
+    [
+      "\"{0}\" changed while it was being copied.",
+      "“{0}”在复制过程中发生了更改。"
+    ],
+    [
+      "Couldn't save {0}. The disk may be full.",
+      "无法保存 {0}，磁盘空间可能已满。"
+    ],
+    [
+      "Can't change folder while {0} is running",
+      "{0} 正在运行时无法切换文件夹"
+    ],
+    [
+      "Simulated update: {0} would restart now",
+      "模拟更新：{0} 将立即重启"
+    ],
+    [
+      "Couldn't reach the release service: {0}",
+      "无法连接发布服务：{0}"
+    ],
+    [
+      "The download could not be unpacked: {0}",
+      "无法解压下载的文件：{0}"
+    ],
+    [
+      "The host ended the upload (status {0}).",
+      "主机终止了上传（状态码 {0}）。"
+    ],
+    [
+      "Couldn't find a free name for {0} in {1}.",
+      "无法在 {1} 中为 {0} 生成可用文件名。"
+    ],
+    [
+      "another account holds the Rex pipe {0}",
+      "另一个账户正占用 Rex 管道 {0}"
+    ],
+    [
+      "the download from {0} was interrupted",
+      "来自 {0} 的下载已中断"
+    ],
+    [
+      "Rex doesn't support {0}:// addresses.",
+      "Rex 不支持 {0}:// 地址。"
+    ],
+    [
+      "This client can't show {0} blocks yet",
+      "此客户端暂不支持显示 {0} 块"
+    ],
+    [
+      "Could not delete {0} of {1} user themes",
+      "无法删除 {1} 个自定义主题中的 {0} 个"
+    ],
+    [
+      "This is the first connection to {0}.",
+      "这是首次连接到 {0}。"
+    ],
+    [
+      "Couldn't save the update next to {0}",
+      "无法将更新保存至 {0} 同级目录"
+    ],
+    [
+      "There's no tab with window_id \"{0}\".",
+      "不存在 window_id 为“{0}”的标签页。"
+    ],
+    [
+      "Could not connect to {0} (reason: {1})",
+      "无法连接到 {0}（原因：{1}）"
+    ],
+    [
+      "From {0} to a port on this computer",
+      "从 {0} 转发至本机端口"
+    ],
+    [
+      "Reset {0} shortcuts to the defaults",
+      "已将 {0} 个快捷键恢复为默认"
+    ],
+    [
+      "Reset 1 shortcut to the defaults",
+      "已将 1 个快捷键恢复为默认"
+    ],
+    [
+      "value must be one of {0}, not \"{1}\".",
+      "值必须是 {0} 之一，不能是“{1}”。"
+    ],
+    [
+      "Couldn't download the update: {0}",
+      "下载更新失败：{0}"
+    ],
+    [
+      "Couldn't download the server: {0}",
+      "下载服务端失败：{0}"
+    ],
+    [
+      "Type a port on {0}, such as 8080",
+      "输入 {0} 上的端口（例如 8080）"
+    ],
+    [
+      "Add \"Open in {0}\" to system menu",
+      "在系统右键菜单中添加“在 {0} 中打开”"
+    ],
+    [
+      "\"{0}\" isn't a valid value for {1}.",
+      "“{0}”不是 {1} 的有效值。"
+    ],
+    [
+      "Install Rex on {0}, then retry.",
+      "请先在 {0} 上安装 Rex，然后重试。"
+    ],
+    [
+      "could not reach the server: {0}",
+      "无法连接到服务端：{0}"
+    ],
+    [
+      "Couldn't check for updates: {0}",
+      "检查更新失败：{0}"
+    ],
+    [
+      "Couldn't save the update to {0}",
+      "无法将更新保存至 {0}"
+    ],
+    [
+      "Couldn't load this folder ({0})",
+      "无法加载此文件夹（{0}）"
+    ],
+    [
+      "Port, host:port, or URL on {0}",
+      "输入 {0} 上的端口、host:port 或 URL"
+    ],
+    [
+      "Couldn't register {0}:// links",
+      "无法注册 {0}:// 协议链接"
+    ],
+    [
+      "session.new_window failed: {0}",
+      "新建标签页失败：{0}"
+    ],
+    [
+      "embedded server zip has no {0}",
+      "内置服务端压缩包缺少 {0}"
+    ],
+    [
+      "Couldn't reach {0} over SSH. {1}",
+      "无法通过 SSH 连接到 {0}。{1}"
+    ],
+    [
+      "Imported \"{0}\" as your {1} theme",
+      "已将“{0}”导入为你的{1}主题"
+    ],
+    [
+      "Rex is on your tailnet at {0}",
+      "Rex 已加入你的 Tailnet：{0}"
+    ],
+    [
+      "Updated the Rex server to {0}",
+      "已将 Rex 服务端更新至 {0}"
+    ],
+    [
+      "Couldn't open onboarding: {0}",
+      "无法打开新手引导：{0}"
+    ],
+    [
+      "session.bootstrap failed: {0}",
+      "初始化会话失败：{0}"
+    ],
+    [
+      "\"{0}\" is larger than 100 MB.",
+      "“{0}”大于 100 MB。"
+    ],
+    [
+      "Couldn't find the font \"{0}\"",
+      "找不到字体“{0}”"
+    ],
+    [
+      "Couldn't run the action: {0}",
+      "无法执行动作：{0}"
+    ],
+    [
+      "Couldn't undo the close: {0}",
+      "无法撤销关闭：{0}"
+    ],
+    [
+      "There's no saved host \"{0}\".",
+      "不存在已保存的主机“{0}”。"
+    ],
+    [
+      "couldn't reach {0} (error {1})",
+      "无法连接到 {0}（错误 {1}）"
+    ],
+    [
+      "could not open {0} (error {1})",
+      "无法打开 {0}（错误 {1}）"
+    ],
+    [
+      "Checking for {0} updates...",
+      "正在检查 {0} 更新…"
+    ],
+    [
+      "Couldn't move the pane: {0}",
+      "无法移动窗格：{0}"
+    ],
+    [
+      "1 problem in init.lua · {0}",
+      "init.lua 中有 1 个问题 · {0}"
+    ],
+    [
+      "The durable host ID is {0}.",
+      "持久主机 ID 为 {0}。"
+    ],
+    [
+      "Could not connect to {0}: {1}",
+      "无法连接到 {0}：{1}"
+    ],
+    [
+      "Couldn't move the tab: {0}",
+      "无法移动标签页：{0}"
+    ],
+    [
+      "Removed {0} from favorites",
+      "已将 {0} 从收藏夹移除"
+    ],
+    [
+      "session.attach failed: {0}",
+      "附加会话失败：{0}"
+    ],
+    [
+      "session.create failed: {0}",
+      "创建会话失败：{0}"
+    ],
+    [
+      "Couldn't download \"{0}\": {1}",
+      "无法下载“{0}”：{1}"
+    ],
+    [
+      "Showing results for \"{0}\"",
+      "正在显示“{0}”的结果"
+    ],
+    [
+      "Saved {0} as your {1} theme",
+      "已将 {0} 保存为你的{1}主题"
+    ],
+    [
+      "Switch Session ({0} on {1})",
+      "切换会话（{1} 上的 {0}）"
+    ],
+    [
+      "Downloading update: {#0}%",
+      "正在下载更新：{#0}%"
+    ],
+    [
+      "Forwarding localhost:{0}",
+      "正在转发 localhost:{0}"
+    ],
+    [
+      "Couldn't copy Rex to {0}",
+      "无法将 Rex 复制到 {0}"
+    ],
+    [
+      "Remove {0} Unknown Keys?",
+      "移除 {0} 个未知键？"
+    ],
+    [
+      "Check for {0} updates...",
+      "检查 {0} 更新…"
+    ],
+    [
+      "Remove 1 Unknown Key?",
+      "移除 1 个未知键？"
+    ],
+    [
+      "Invalid value for {0}: {1}",
+      "{0} 的值无效：{1}"
+    ],
+    [
+      "Deleted {#0} user themes",
+      "已删除 {#0} 个自定义主题"
+    ],
+    [
+      "couldn't connect to {0}",
+      "无法连接到 {0}"
+    ],
+    [
+      "No settings match \"{0}\"",
+      "没有匹配“{0}”的设置项"
+    ],
+    [
+      "There's no shell \"{0}\".",
+      "不存在 Shell“{0}”。"
+    ],
+    [
+      "Deleted 1 user theme",
+      "已删除 1 个自定义主题"
+    ],
+    [
+      "Couldn't forward {0}: {1}",
+      "无法转发 {0}：{1}"
+    ],
+    [
+      "Couldn't save {0} in {1}.",
+      "无法将 {0} 保存到 {1}。"
+    ],
+    [
+      "layer: {0}  children: {1}",
+      "层级：{0}  子元素：{1}"
+    ],
+    [
+      "[Exited with code {#0}]",
+      "[已退出，退出码 {#0}]"
+    ],
+    [
+      "Opened a copy of \"{0}\"",
+      "已打开“{0}”的副本"
+    ],
+    [
+      "Added {0} to favorites",
+      "已将 {0} 添加到收藏夹"
+    ],
+    [
+      "There's no pane \"{0}\".",
+      "不存在窗格“{0}”。"
+    ],
+    [
+      "upgrade refused: {0} {1}",
+      "升级被拒绝：{0} {1}"
+    ],
+    [
+      "could not install {0}",
+      "无法安装 {0}"
+    ],
+    [
+      "Disconnected from {0}",
+      "已断开与 {0} 的连接"
+    ],
+    [
+      "Closed localhost:{0}",
+      "已关闭转发 localhost:{0}"
+    ],
+    [
+      "Couldn't upload: {0}",
+      "上传失败：{0}"
+    ],
+    [
+      "Couldn't read \"{0}\".",
+      "无法读取“{0}”。"
+    ],
+    [
+      "Couldn't create {0}.",
+      "无法创建 {0}。"
+    ],
+    [
+      "Connecting to {0}...",
+      "正在连接到 {0}…"
+    ],
+    [
+      "could not create {0}",
+      "无法创建 {0}"
+    ],
+    [
+      "Moved {0} from {1} to {2}",
+      "已将 {0} 从 {1} 移至 {2}"
+    ],
+    [
+      "Sign in to {0} as {1}.",
+      "以 {1} 身份登录 {0}。"
+    ],
+    [
+      "Uploading {#0} files",
+      "正在上传 {#0} 个文件"
+    ],
+    [
+      "There's no tab {#0}.",
+      "不存在标签页 {#0}。"
+    ],
+    [
+      "On the {0} channel.",
+      "当前处于{0}通道。"
+    ],
+    [
+      "Couldn't open \"{0}\"",
+      "无法打开“{0}”"
+    ],
+    [
+      "Couldn't create {0}",
+      "无法创建 {0}"
+    ],
+    [
+      "Couldn't remove {0}",
+      "无法移除 {0}"
+    ],
+    [
+      "Nothing named \"{0}\"",
+      "找不到名为“{0}”的项目"
+    ],
+    [
+      "could not write {0}",
+      "无法写入 {0}"
+    ],
+    [
+      "Tab {0} · {1} · Pane {2}",
+      "标签页 {0} · {1} · 窗格 {2}"
+    ],
+    [
+      "Show {0} and {#1} More",
+      "显示 {0} 及另外 {#1} 项"
+    ],
+    [
+      "Same server as {0}",
+      "与 {0} 为同一服务端"
+    ],
+    [
+      "Update failed: {0}",
+      "更新失败：{0}"
+    ],
+    [
+      "Downloading {0}...",
+      "正在下载 {0}…"
+    ],
+    [
+      "Couldn't save {0}.",
+      "无法保存 {0}。"
+    ],
+    [
+      "Couldn't open {0}.",
+      "无法打开 {0}。"
+    ],
+    [
+      "Could not open {0}",
+      "无法打开 {0}"
+    ],
+    [
+      "Couldn't read {0}.",
+      "无法读取 {0}。"
+    ],
+    [
+      "Couldn't start {0}",
+      "无法启动 {0}"
+    ],
+    [
+      "Administrator: {0}",
+      "管理员：{0}"
+    ],
+    [
+      "Waiting for {0}...",
+      "正在等待 {0}…"
+    ],
+    [
+      "Removed {0} from {1}",
+      "已将 {0} 从 {1} 移除"
+    ],
+    [
+      "Close Other {0}s?",
+      "确定关闭其他{0}？"
+    ],
+    [
+      "Forwarding {0}...",
+      "正在转发 {0}…"
+    ],
+    [
+      "Last Checked: {0}",
+      "上次检查：{0}"
+    ],
+    [
+      "Open {0} Setup...",
+      "打开 {0} 安装设置…"
+    ],
+    [
+      "Downloading \"{0}\"",
+      "正在下载“{0}”"
+    ],
+    [
+      "New Session \"{0}\"",
+      "新建会话“{0}”"
+    ],
+    [
+      "Open New Tab: {0}",
+      "新建标签页：{0}"
+    ],
+    [
+      "could not run {0}",
+      "无法运行 {0}"
+    ],
+    [
+      "Installing {0}...",
+      "正在安装 {0}…"
+    ],
+    [
+      "Restarting {0}...",
+      "正在重启 {0}…"
+    ],
+    [
+      "Reverted {0} to {1}",
+      "已将 {0} 还原为 {1}"
+    ],
+    [
+      "Remapped {0} to {1}",
+      "已将 {0} 重新映射为 {1}"
+    ],
+    [
+      "API revision {#0}",
+      "API 修订版 {#0}"
+    ],
+    [
+      "Close Other {0}s",
+      "关闭其他{0}"
+    ],
+    [
+      "Signed in as {0}",
+      "已登录：{0}"
+    ],
+    [
+      "Unknown task {0}",
+      "未知任务 {0}"
+    ],
+    [
+      "Connected to {0}",
+      "已连接到 {0}"
+    ],
+    [
+      "Updated to {0} {1}",
+      "已更新至 {0} {1}"
+    ],
+    [
+      "Sign in to {0}.",
+      "登录 {0}。"
+    ],
+    [
+      "Starting {0}...",
+      "正在启动 {0}…"
+    ],
+    [
+      "Enter Mode: {0}",
+      "进入模式：{0}"
+    ],
+    [
+      "QR code for {0}",
+      "{0} 的二维码"
+    ],
+    [
+      "Resize Pane {0}",
+      "向{0}调整窗格大小"
+    ],
+    [
+      "Updating {0}...",
+      "正在更新 {0}…"
+    ],
+    [
+      "Stopping {0}...",
+      "正在停止 {0}…"
+    ],
+    [
+      "Checking {0}...",
+      "正在检查 {0}…"
+    ],
+    [
+      "Copyright {#0} {1}",
+      "版权所有 © {#0} {1}"
+    ],
+    [
+      "Focus Pane {#0}",
+      "聚焦窗格 {#0}"
+    ],
+    [
+      "Rex Server {0}",
+      "Rex 服务端 {0}"
+    ],
+    [
+      "Tailscale: {0}",
+      "Tailscale：{0}"
+    ],
+    [
+      "Uninstall {0}?",
+      "确定卸载 {0}？"
+    ],
+    [
+      "Loading {0}...",
+      "正在加载 {0}…"
+    ],
+    [
+      "Reset {0} to {1}",
+      "已将 {0} 重置为 {1}"
+    ],
+    [
+      "Added {0} to {1}",
+      "已将 {0} 添加到 {1}"
+    ],
+    [
+      "Go to Tab {#0}",
+      "跳转到标签页 {#0}"
+    ],
+    [
+      "Delete \"{0}\"?",
+      "确定删除“{0}”？"
+    ],
+    [
+      "Installed {0}",
+      "已安装 {0}"
+    ],
+    [
+      "Move Pane {0}",
+      "向{0}移动窗格"
+    ],
+    [
+      "Shortcut: {0}",
+      "快捷键：{0}"
+    ],
+    [
+      "source: {0}:{1}",
+      "源码：{0}:{1}"
+    ],
+    [
+      "Built on {0}",
+      "构建于 {0}"
+    ],
+    [
+      "Released {0}",
+      "发布于 {0}"
+    ],
+    [
+      "Welcome, {0}",
+      "欢迎，{0}"
+    ],
+    [
+      "Warning: {0}",
+      "警告：{0}"
+    ],
+    [
+      "Version: {0}",
+      "版本：{0}"
+    ],
+    [
+      "Channel: {0}",
+      "通道：{0}"
+    ],
+    [
+      "Default: {0}",
+      "默认：{0}"
+    ],
+    [
+      "palette {#0}",
+      "配色 {#0}"
+    ],
+    [
+      "Forward {0}",
+      "转发 {0}"
+    ],
+    [
+      "Version {0}",
+      "版本 {0}"
+    ],
+    [
+      "Open in {0}",
+      "在 {0} 中打开"
+    ],
+    [
+      "Deleted {0}",
+      "已删除 {0}"
+    ],
+    [
+      "Copy of {0}",
+      "{0} 的副本"
+    ],
+    [
+      "Remove {0}?",
+      "确定移除 {0}？"
+    ],
+    [
+      "Removed {0}",
+      "已移除 {0}"
+    ],
+    [
+      "Created {0}",
+      "已创建 {0}"
+    ],
+    [
+      "Shells: {0}",
+      "Shell：{0}"
+    ],
+    [
+      "Status: {0}",
+      "状态：{0}"
+    ],
+    [
+      "Server: {0}",
+      "服务端：{0}"
+    ],
+    [
+      "Client: {0}",
+      "客户端：{0}"
+    ],
+    [
+      "Action: {0}",
+      "动作：{0}"
+    ],
+    [
+      "Updated {0}",
+      "更新于 {0}"
+    ],
+    [
+      "Theme: {0}",
+      "主题：{0}"
+    ],
+    [
+      "Remove {0}",
+      "移除 {0}"
+    ],
+    [
+      "Copied {0}",
+      "已复制 {0}"
+    ],
+    [
+      "Error: {0}",
+      "错误：{0}"
+    ],
+    [
+      "Loaded {0}",
+      "已加载 {0}"
+    ],
+    [
+      "Opened {0}",
+      "已打开 {0}"
+    ],
+    [
+      "Closed {0}",
+      "已关闭 {0}"
+    ],
+    [
+      "Host: {0}",
+      "主机：{0}"
+    ],
+    [
+      "Wrote {0}",
+      "已写入 {0}"
+    ],
+    [
+      "Saved {0}",
+      "已保存 {0}"
+    ],
+    [
+      "Sent {0}",
+      "已发送 {0}"
+    ],
+    [
+      "Show {0}",
+      "显示 {0}"
+    ],
+    [
+      "Tab {#0}",
+      "标签页 {#0}"
+    ],
+    [
+      "{0} can't open \"{1}\". It opens http, https and mailto links, {2}://settings and {3}://tab.",
+      "{0} 无法打开“{1}”。仅支持 http、https、mailto 链接以及 {2}://settings 和 {3}://tab。"
+    ],
+    [
+      "{0} is not accepting actions. Turn on Client: Remote Control in its Settings.",
+      "{0} 未允许远程执行动作。请在其设置中开启“客户端：远程控制”。"
+    ],
+    [
+      "{0} and {1} are still running in other {2}s. Closing them will end those programs.",
+      "{0} 和 {1} 仍在其他{2}中运行。关闭它们将终止这些程序。"
+    ],
+    [
+      "{0} is still running in this window. Closing the window will end it.",
+      "{0} 仍在此窗口中运行。关闭窗口将终止该程序。"
+    ],
+    [
+      "{0} is still running in another {1}. Closing the other {2}s will end it.",
+      "{0} 仍在另一个{1}中运行。关闭其他{2}将终止该程序。"
+    ],
+    [
+      "{0} is still running in this pane. Closing the pane will end it.",
+      "{0} 仍在此窗格中运行。关闭窗格将终止该程序。"
+    ],
+    [
+      "{0} is still running in this tab. Closing the tab will end it.",
+      "{0} 仍在此标签页中运行。关闭标签页将终止该程序。"
+    ],
+    [
+      "{0} quit unexpectedly, and a crash report couldn't be saved.",
+      "{0} 意外退出，且无法保存崩溃报告。"
+    ],
+    [
+      "{0} quit unexpectedly.\n\nA crash report was saved to:\n{1}",
+      "{0} 意外退出。\n\n崩溃报告已保存至：\n{1}"
+    ],
+    [
+      "{0} isn't a file. Only files can be uploaded.",
+      "{0} 不是文件，仅支持上传文件。"
+    ],
+    [
+      "{0} can fix them in the pane on the right.",
+      "{0} 可在右侧窗格中为你修复这些问题。"
+    ],
+    [
+      "{0} Press {1} to open one beside setup.",
+      "{0} 按 {1} 可在设置旁打开一个。"
+    ],
+    [
+      "{0} needs your security key's PIN.",
+      "{0} 需要你的安全密钥 PIN 码。"
+    ],
+    [
+      "{0} updates start after {1} restarts",
+      "{0} 的更新将在 {1} 重启后生效"
+    ],
+    [
+      "{0} asks for a verification code.",
+      "{0} 要求输入验证码。"
+    ],
+    [
+      "{0} continues once you touch it.",
+      "轻触安全密钥后 {0} 将继续。"
+    ],
+    [
+      "{0} failed. Its window says why.",
+      "{0} 失败，请查看其窗口了解原因。"
+    ],
+    [
+      "{0} needs the passphrase for {1}.",
+      "{0} 需要 {1} 的密钥口令。"
+    ],
+    [
+      "{0} and switched to light mode",
+      "{0}并已切换为浅色模式"
+    ],
+    [
+      "{0} and switched to dark mode",
+      "{0}并已切换为深色模式"
+    ],
+    [
+      "{0} is migrating your config",
+      "{0} 正在迁移你的配置"
+    ],
+    [
+      "{0} problems in init.lua · {1}",
+      "init.lua 中有 {0} 个问题 · {1}"
+    ],
+    [
+      "{0} can't show a {1} prompt.",
+      "{0} 无法显示 {1} 提示。"
+    ],
+    [
+      "{0} isn't connected to {1}.",
+      "{0} 未连接到 {1}。"
+    ],
+    [
+      "{0} is not a valid port.",
+      "{0} 不是有效的端口号。"
+    ],
+    [
+      "{0} needs a passphrase.",
+      "{0} 需要密钥口令。"
+    ],
+    [
+      "{0} isn't a saved host.",
+      "{0} 不是已保存的主机。"
+    ],
+    [
+      "{0} has no setting \"{1}\".",
+      "{0} 没有名为“{1}”的设置。"
+    ],
+    [
+      "{0} does not offer \"{1}\".",
+      "{0} 未提供“{1}”。"
+    ],
+    [
+      "{0} Server not running",
+      "{0} 服务端未运行"
+    ],
+    [
+      "{0} is waiting for you",
+      "{0} 正在等你操作"
+    ],
+    [
+      "{0} ran into a problem",
+      "{0} 遇到了问题"
+    ],
+    [
+      "{0} exited with code {1}",
+      "{0} 已退出（退出码 {1}）"
+    ],
+    [
+      "{0}, line {1}, column {2}",
+      "{0}，第 {1} 行，第 {2} 列"
+    ],
+    [
+      "{0} isn't installed",
+      "{0} 未安装"
+    ],
+    [
+      "{0} · HTTPS pending",
+      "{0} · 正在等待 HTTPS"
+    ],
+    [
+      "{0} Needs an Answer",
+      "{0} 等待回复"
+    ],
+    [
+      "{0} answered HTTP {1}",
+      "{0} 返回了 HTTP {1}"
+    ],
+    [
+      "{#0} other programs",
+      "另外 {#0} 个程序"
+    ],
+    [
+      "{#0} other sessions",
+      "另外 {#0} 个会话"
+    ],
+    [
+      "{0}\nSwitch Session",
+      "{0}\n切换会话"
+    ],
+    [
+      "{#0} GUI Overrides",
+      "{#0} 项界面覆盖"
+    ],
+    [
+      "{0} is up to date",
+      "{0} 已是最新版本"
+    ],
+    [
+      "{0} {1} (built on {2})",
+      "{0} {1}（构建于 {2}）"
+    ],
+    [
+      "{0}, taken from {1}",
+      "{0}（原绑定于 {1}）"
+    ],
+    [
+      "{0} is available",
+      "{0} 已可用"
+    ],
+    [
+      "{#0} connections",
+      "{#0} 个连接"
+    ],
+    [
+      "{#0} seconds ago",
+      "{#0} 秒前"
+    ],
+    [
+      "{#0} minutes ago",
+      "{#0} 分钟前"
+    ],
+    [
+      "{#0} months ago",
+      "{#0} 个月前"
+    ],
+    [
+      "{0} on FreeBSD",
+      "{0}（FreeBSD）"
+    ],
+    [
+      "{0} on Windows",
+      "{0}（Windows）"
+    ],
+    [
+      "{0} on the web",
+      "{0}（网页端）"
+    ],
+    [
+      "{0} and {#1} more",
+      "{0} 及另外 {#1} 项"
+    ],
+    [
+      "{0}\nBuilt on {1}",
+      "{0}\n构建于 {1}"
+    ],
+    [
+      "{0} Server · {1}",
+      "{0} 服务端 · {1}"
+    ],
+    [
+      "{#0} hours ago",
+      "{#0} 小时前"
+    ],
+    [
+      "{#0} weeks ago",
+      "{#0} 周前"
+    ],
+    [
+      "{#0} years ago",
+      "{#0} 年前"
+    ],
+    [
+      "{#0} shortcuts",
+      "{#0} 个快捷键"
+    ],
+    [
+      "{0} timed out",
+      "{0} 已超时"
+    ],
+    [
+      "{0}\n{1} Server {2}",
+      "{0}\n{1} 服务端 {2}"
+    ],
+    [
+      "{0} Version {1}",
+      "{0} 版本 {1}"
+    ],
+    [
+      "{0} failed: {1}",
+      "{0} 失败：{1}"
+    ],
+    [
+      "{#0} selected",
+      "已选择 {#0} 项"
+    ],
+    [
+      "{#0} days ago",
+      "{#0} 天前"
+    ],
+    [
+      "{#0} sessions",
+      "{#0} 个会话"
+    ],
+    [
+      "{#0} settings",
+      "{#0} 项设置"
+    ],
+    [
+      "{#0} warnings",
+      "{#0} 个警告"
+    ],
+    [
+      "{0} on Linux",
+      "{0}（Linux）"
+    ],
+    [
+      "{0} on macOS",
+      "{0}（macOS）"
+    ],
+    [
+      "{0} Server {1}",
+      "{0} 服务端 {1}"
+    ],
+    [
+      "{#0} matches",
+      "{#0} 个匹配"
+    ],
+    [
+      "{#0} results",
+      "{#0} 条结果"
+    ],
+    [
+      "{#0} seconds",
+      "{#0} 秒"
+    ],
+    [
+      "{#0} minutes",
+      "{#0} 分钟"
+    ],
+    [
+      "{0}, {1} away",
+      "{0}，相距 {1}"
+    ],
+    [
+      "{#0} themes",
+      "{#0} 个主题"
+    ],
+    [
+      "{#0} errors",
+      "{#0} 个错误"
+    ],
+    [
+      "{0} (home)",
+      "{0}（主目录）"
+    ],
+    [
+      "{0} on iOS",
+      "{0}（iOS）"
+    ],
+    [
+      "{#0} bytes",
+      "{#0} 字节"
+    ],
+    [
+      "{#0} panes",
+      "{#0} 个窗格"
+    ],
+    [
+      "{#0} hours",
+      "{#0} 小时"
+    ],
+    [
+      "{#0} items",
+      "{#0} 项"
+    ],
+    [
+      "{#0} files",
+      "{#0} 个文件"
+    ],
+    [
+      "{#0} hosts",
+      "{#0} 台主机"
+    ],
+    [
+      "{0} Theme",
+      "{0} 主题"
+    ],
+    [
+      "{0} via {1}",
+      "{0}（经由 {1}）"
+    ],
+    [
+      "{#0} tabs",
+      "{#0} 个标签页"
+    ],
+    [
+      "{#0} days",
+      "{#0} 天"
+    ],
+    [
+      "{#0}s ago",
+      "{#0} 秒前"
+    ],
+    [
+      "{#0}m ago",
+      "{#0} 分钟前"
+    ],
+    [
+      "{#0}h ago",
+      "{#0} 小时前"
+    ],
+    [
+      "{#0}d ago",
+      "{#0} 天前"
+    ],
+    [
+      "{#0} of {#1}",
+      "{#0} / {#1}"
+    ],
+    [
+      "{0} ago",
+      "{0}前"
+    ],
+    [
+      "{0} (Admin)",
+      "{0}（管理员）"
+    ]
+  ],
+  "value_tokens": {
+    "tab": "标签页",
+    "Tab": "标签页",
+    "pane": "窗格",
+    "Pane": "窗格",
+    "session": "会话",
+    "Session": "会话",
+    "window": "窗口",
+    "Window": "窗口",
+    "dark": "深色",
+    "light": "浅色",
+    "left": "左",
+    "right": "右",
+    "up": "上",
+    "down": "下",
+    "Left": "左",
+    "Right": "右",
+    "Up": "上",
+    "Down": "下",
+    "Never": "从未",
+    "just now": "刚刚",
+    "Running": "运行中",
+    "Running with Issues": "运行中（存在问题）",
+    "Stopped": "已停止",
+    "Not running": "未运行",
+    "Starting": "正在启动",
+    "Stopping": "正在停止",
+    "Restarting": "正在重启",
+    "Connected": "已连接",
+    "Disconnected": "已断开",
+    "Connecting": "正在连接",
+    "Reconnecting": "正在重连",
+    "Online": "在线",
+    "Failed": "失败",
+    "Issues": "存在问题",
+    "Bundled": "内置版",
+    "bundled": "内置版",
+    "Stable": "稳定版",
+    "stable": "稳定版",
+    "Preview": "预览版",
+    "preview": "预览版",
+    "Snapshot": "快照版",
+    "snapshot": "快照版",
+    "second": "秒",
+    "seconds": "秒",
+    "minute": "分钟",
+    "minutes": "分钟",
+    "hour": "小时",
+    "hours": "小时",
+    "day": "天",
+    "days": "天",
+    "week": "周",
+    "weeks": "周",
+    "month": "个月",
+    "months": "个月",
+    "year": "年",
+    "years": "年",
+    "Copy": "复制",
+    "Normal": "正常",
+    "Insert": "插入",
+    "Visual": "可视",
+    "Search": "搜索",
+    "the tab": "标签页",
+    "the pane": "窗格",
+    "the window": "窗口",
+    "Command Prompt": "命令提示符",
+    "Admin": "管理员"
+  }
+}

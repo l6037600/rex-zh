@@ -1,0 +1,45 @@
+name: Build DWrite.dll (Windows x64)
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build dist/DWrite.dll
+        shell: pwsh
+        run: |
+          .\src\build.ps1
+          $hash = (Get-FileHash -LiteralPath .\dist\DWrite.dll -Algorithm SHA256).Hash
+          Write-Host "SHA256(DWrite.dll) = $hash"
+
+      - name: Package zip bundle
+        shell: pwsh
+        run: |
+          $stage = Join-Path $env:RUNNER_TEMP 'rex-zh-pkg'
+          New-Item -ItemType Directory -Force -Path "$stage\dist", "$stage\catalog" | Out-Null
+          Copy-Item .\rex-zh.ps1, .\一键汉化Rex.cmd, .\一键还原英文Rex.cmd, .\README.md, .\LICENSE -Destination $stage
+          Copy-Item .\dist\DWrite.dll -Destination "$stage\dist\"
+          Copy-Item .\catalog\zh-CN.json -Destination "$stage\catalog\"
+          Compress-Archive -Path "$stage\*" -DestinationPath .\rex-zh-win64.zip -Force
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: rex-zh-win64
+          path: |
+            dist/DWrite.dll
+            rex-zh-win64.zip
