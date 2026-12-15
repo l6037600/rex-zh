@@ -1,18 +1,18 @@
-# rex-zh — Rex Windows 客户端零侵入简体中文汉化插件
+# rex-zh — Rex Windows 客户端简体中文汉化插件
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6.svg)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Build](https://github.com/l6037600/rex-zh/actions/workflows/build.yml/badge.svg)](https://github.com/l6037600/rex-zh/actions/workflows/build.yml)
 
-为 [Rex](https://rex.superlogical.com/) Windows 桌面客户端打造的**零侵入、零污染、可插拔、跨版本自适应**运行期简体中文汉化插件与一键管理脚本。
+[Rex](https://rex.superlogical.com/) Windows 桌面客户端的可插拔简体中文汉化插件与一键管理脚本。
 
-> **核心承诺**：绝不修改 `rex.exe` 本体（保留官方数字签名），绝不触碰 `rex-server.exe` 服务端（所有终端会话零中断），不写注册表、不留后台常驻进程；放进 1 个 `DWrite.dll` 即启用汉化，删除该文件即秒回纯英文原版。
+> 不修改 `rex.exe` 本体（保留官方数字签名），不触碰 `rex-server.exe` 服务端（已开终端会话不断）；放进单个 `DWrite.dll` 即启用中文，删除即还原纯英文原版。
 
 ---
 
 ## 特性一览
 
-- **0 侵入 & 0 污染**：不改动 `rex.exe`、`rex.com`、`rex-server.exe`、`config.ini` 与 `init.lua`，安装目录仅放置单个自包含代理文件 `DWrite.dll`（静态链接 `/MT`，仅依赖 `KERNEL32.dll`，唯一导出 `DWriteCreateFactory @1`）。
+- **可插拔 & 不改原文件**：不改动 `rex.exe`、`rex.com`、`rex-server.exe`、`config.ini` 与 `init.lua`，安装目录仅放置单个自包含代理文件 `DWrite.dll`（静态链接 `/MT`，仅依赖 `KERNEL32.dll`，唯一导出 `DWriteCreateFactory @1`）。
 - **跨版本自适应**：零硬编码文件偏移。在首次进入 GUI/托盘时（CLI 子命令零开销），运行期扫描 Odin 嵌入的 `Source_Code_Location`、`.pdata` 与调用图动态定位 UI 文本管线，Rex 更新后仍可自动适配。
 - **全面覆盖无死角**（内置 **2020 条精确词条 + 343 条动态模板**）：
   - 全部 10 个设置页、33 个分组、148 项设置名/描述/下拉枚举选项
