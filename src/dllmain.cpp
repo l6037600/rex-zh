@@ -476,7 +476,7 @@ HRESULT WINAPI Hook_WindowsCreateString(const wchar_t* src, uint32_t len, void**
     return g_orig_WindowsCreateString(src, len, hstr);
 }
 
-bool IsHostRexExe() {
+bool IsHostRexClient() {
     wchar_t path[MAX_PATH]{};
     DWORD n = GetModuleFileNameW(nullptr, path, MAX_PATH);
     if (n == 0 || n >= MAX_PATH) return false;
@@ -484,7 +484,9 @@ bool IsHostRexExe() {
     for (DWORD i = 0; i < n; ++i) {
         if (path[i] == L'\\' || path[i] == L'/') base = path + i + 1;
     }
-    return _wcsicmp(base, L"rex.exe") == 0;
+    // rexapp.exe is the Windows client since 0.1.1-preview.54.
+    // rex.exe is the older GUI. The server is also rex.exe now, but it does not import DWrite.
+    return _wcsicmp(base, L"rexapp.exe") == 0 || _wcsicmp(base, L"rex.exe") == 0;
 }
 
 bool IsDisabledByEnv() {
@@ -536,7 +538,7 @@ BOOL APIENTRY DllMain(HMODULE hModule, DWORD reason, LPVOID) {
             }
         }
 
-        if (IsHostRexExe() && !IsDisabledByEnv()) {
+        if (IsHostRexClient() && !IsDisabledByEnv()) {
             g_active = true;
             HMODULE exe = GetModuleHandleW(nullptr);
             rexzh::PatchIAT(exe, "USER32.dll", "CreateWindowExW", &Hook_CreateWindowExW, &g_orig_CreateWindowExW);

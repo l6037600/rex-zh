@@ -4,8 +4,8 @@
 .DESCRIPTION
     通过 Windows 标准 DLL 搜索顺序在 Rex 客户端目录放置单个代理 DWrite.dll，
     运行期动态定位 Odin UI 文本管线与原生 Win32 界面 API 进行汉化：
-      - 绝不修改 rex.exe 原文件（保留官方数字签名与原始字节）
-      - 绝不停止、重启或触碰 rex-server.exe 服务端（会话与终端完全不断）
+      - 绝不修改客户端原文件（官方 rexapp.exe，旧版 rex.exe；保留数字签名与原始字节）
+      - 绝不停止、重启或触碰服务端（官方 rex.exe，旧版 rex-server.exe；会话与终端完全不断）
       - 零注册表写入、零残留文件，卸载即删除单个 DWrite.dll
       - 零硬编码偏移，基于 Odin Source_Code_Location + 调用图自动适配版本更新
 .EXAMPLE
@@ -14,7 +14,7 @@
     .\rex-zh.ps1 -Status         # 查看 Rex 路径、签名状态、汉化状态与进程 PID
     .\rex-zh.ps1 -Audit          # 启用审计模式重启客户端，将未汉化 UI 文本记录到 %TEMP%\rex-zh-audit.log
     .\rex-zh.ps1 -Build          # 根据 catalog\zh-CN.json 重新编译 DWrite.dll 并安装
-    .\rex-zh.ps1 -RestoreClean   # 若当前 rex.exe 为旧版无签名魔改文件，先恢复同目录官方签名原版再安装
+    .\rex-zh.ps1 -RestoreClean   # 若当前客户端为旧版无签名魔改文件，先恢复同目录官方签名原版再安装
 #>
 [CmdletBinding()]
 param(
@@ -55,11 +55,17 @@ function Test-HasDWriteImport([string]$FilePath) {
 function Test-IsRexDesktopExe([string]$ExePath) {
     if (-not $ExePath -or -not (Test-Path -LiteralPath $ExePath -PathType Leaf)) { return $false }
     $full = (Resolve-Path -LiteralPath $ExePath).Path
-    if ([System.IO.Path]::GetFileName($full) -ine 'rex.exe') { return $false }
-    # Exclude the bundled Go CLI sitting beside rex-server.exe
-    $dir = Split-Path -Parent $full
-    if (Test-Path -LiteralPath (Join-Path $dir 'rex-server.exe')) { return $false }
-    if ($full -match '\\Superlogical\\Rex\\bin\\rex\.exe$') { return $false }
+    $name = [System.IO.Path]::GetFileName($full)
+    $isApp = $name -ieq 'rexapp.exe'      # client since 0.1.1-preview.54
+    $isLegacy = $name -ieq 'rex.exe'      # GUI before that split
+    if (-not $isApp -and -not $isLegacy) { return $false }
+    if ($isLegacy) {
+        # rex.exe is the server and CLI after the split. The old Go CLI also sat beside rex-server.exe.
+        $dir = Split-Path -Parent $full
+        if (Test-Path -LiteralPath (Join-Path $dir 'rex-server.exe')) { return $false }
+        if ($full -match '\\Superlogical\\Rex\\bin\\rex\.exe$') { return $false }
+        if ($full -match '\\Rex Server\\rex\.exe$') { return $false }
+    }
     return Test-HasDWriteImport $full
 }
 
@@ -104,7 +110,13 @@ function Find-RexClient([string]$ExplicitDir) {
         param([string]$Path, [string]$Source)
         if (-not $Path) { return }
         $p = $Path.Trim().Trim('"')
-        if (Test-Path -LiteralPath $p -PathType Container) { $p = Join-Path $p 'rex.exe' }
+        if (Test-Path -LiteralPath $p -PathType Container) {
+            # Official client name first, then the pre-split GUI.
+            foreach ($clientName in @('rexapp.exe', 'rex.exe')) {
+                & $addCand (Join-Path $p $clientName) $Source
+            }
+            return
+        }
         if (Test-Path -LiteralPath $p -PathType Leaf) {
             $full = (Resolve-Path -LiteralPath $p).Path
             if (-not ($candidates | Where-Object { $_.Exe -ieq $full })) {
@@ -115,11 +127,13 @@ function Find-RexClient([string]$ExplicitDir) {
 
     if ($ExplicitDir) { & $addCand $ExplicitDir '参数指定' }
 
-    # 1. Running rex.exe
+    # 1. Running client (rexapp.exe, then the older rex.exe GUI)
     try {
-        $procs = Get-CimInstance Win32_Process -Filter "Name='rex.exe'" -ErrorAction SilentlyContinue
-        foreach ($pr in $procs) {
-            if ($pr.ExecutablePath) { & $addCand $pr.ExecutablePath "运行中进程 (PID $($pr.ProcessId))" }
+        foreach ($procName in @('rexapp.exe', 'rex.exe')) {
+            $procs = Get-CimInstance Win32_Process -Filter "Name='$procName'" -ErrorAction SilentlyContinue
+            foreach ($pr in $procs) {
+                if ($pr.ExecutablePath) { & $addCand $pr.ExecutablePath "运行中进程 (PID $($pr.ProcessId))" }
+            }
         }
     } catch {}
 
@@ -146,8 +160,10 @@ function Find-RexClient([string]$ExplicitDir) {
 
     # 4. PATH / where.exe
     try {
-        $whereOut = & where.exe rex.exe 2>$null
-        foreach ($w in $whereOut) { & $addCand $w 'PATH 环境变量' }
+        foreach ($procName in @('rexapp.exe', 'rex.exe')) {
+            $whereOut = & where.exe $procName 2>$null
+            foreach ($w in $whereOut) { & $addCand $w 'PATH 环境变量' }
+        }
     } catch {}
 
     # 5. Common directories
@@ -175,7 +191,8 @@ function Find-RexClient([string]$ExplicitDir) {
 function Get-RunningRexClients([string]$ExePath) {
     $list = New-Object System.Collections.Generic.List[object]
     try {
-        $procs = Get-CimInstance Win32_Process -Filter "Name='rex.exe'" -ErrorAction SilentlyContinue
+        $procName = [System.IO.Path]::GetFileName($ExePath)
+        $procs = Get-CimInstance Win32_Process -Filter "Name='$procName'" -ErrorAction SilentlyContinue
         foreach ($pr in $procs) {
             if ($pr.ExecutablePath -and ($pr.ExecutablePath -ieq $ExePath)) {
                 $list.Add($pr)
@@ -185,17 +202,27 @@ function Get-RunningRexClients([string]$ExePath) {
     return $list.ToArray()
 }
 
-function Get-RunningRexServers {
+function Get-RunningRexServers([string]$ClientExe) {
     $list = New-Object System.Collections.Generic.List[int]
     try {
-        $procs = Get-Process -Name 'rex-server' -ErrorAction SilentlyContinue
-        foreach ($p in $procs) { $list.Add($p.Id) }
+        $procs = Get-CimInstance Win32_Process -Filter "Name='rex-server.exe' OR Name='rex.exe'" -ErrorAction SilentlyContinue
+        foreach ($pr in $procs) {
+            if ($pr.Name -ieq 'rex-server.exe') {
+                $list.Add([int]$pr.ProcessId)
+                continue
+            }
+            if ($ClientExe -and $pr.ExecutablePath -and ($pr.ExecutablePath -ieq $ClientExe)) { continue }
+            # Official server is `rex.exe server run`. A bare rex.exe may be the old GUI.
+            $cmd = [string]$pr.CommandLine
+            if ($cmd -match '(?i)(^|\s)server(\s|$)') { $list.Add([int]$pr.ProcessId) }
+        }
     } catch {}
     return $list.ToArray()
 }
 
 function Get-OfficialSignedBackup([string]$Dir, [string]$ExePath) {
-    $items = Get-ChildItem -LiteralPath $Dir -Filter 'rex.exe.*' -File -ErrorAction SilentlyContinue |
+    $leaf = [System.IO.Path]::GetFileName($ExePath)
+    $items = Get-ChildItem -LiteralPath $Dir -Filter "$leaf.*" -File -ErrorAction SilentlyContinue |
         Where-Object { $_.FullName -ine $ExePath -and $_.Name -notmatch '\.(tmp|new|old-zh)$' } |
         Sort-Object LastWriteTime -Descending
     foreach ($it in $items) {
@@ -215,7 +242,7 @@ function Stop-RexClientOnly([string]$ExePath, [string]$TargetDll) {
     }
     $savedArgs = Extract-ArgsFromCommandLine $running[0].CommandLine
     $pids = $running | ForEach-Object { $_.ProcessId }
-    Write-Step "正在仅关闭 Rex 客户端进程 (PID: $($pids -join ', '))，绝不触碰 rex-server 服务端..."
+    Write-Step "正在仅关闭 Rex 客户端进程 (PID: $($pids -join ', '))，绝不触碰服务端..."
 
     foreach ($pidItem in $pids) {
         try {
@@ -276,9 +303,9 @@ function Start-RexClient([string]$ExePath, [string[]]$SavedArgs, [bool]$ServerAl
             $launchArgs.Add($a)
         }
     }
-    # Always launch GUI 'app' when restarting via the script so the window reappears immediately
-    # (Rex manages its tray icon automatically via config.ini show_tray_icon).
-    if ($launchArgs.Count -eq 0) {
+    # The pre-split GUI was `rex.exe app`. rexapp.exe is the window itself;
+    # `rex app` is only the CLI, and rexapp.exe treats a bare argument as a folder.
+    if ($launchArgs.Count -eq 0 -and ([System.IO.Path]::GetFileName($ExePath) -ine 'rexapp.exe')) {
         $launchArgs.Add('app')
     }
 
@@ -321,8 +348,9 @@ if (-not $rex) {
 }
 
 $targetDll = Join-Path $rex.Dir 'DWrite.dll'
+$clientLeaf = [System.IO.Path]::GetFileName($rex.Exe)
 $sig = Get-AuthenticodeSignature -LiteralPath $rex.Exe
-$serversBefore = @(Get-RunningRexServers)
+$serversBefore = @(Get-RunningRexServers $rex.Exe)
 $clientsNow = @(Get-RunningRexClients $rex.Exe)
 $comPath = Join-Path $rex.Dir 'rex.com'
 
@@ -394,7 +422,7 @@ if ($Uninstall) {
         $alive = Get-Process -Id $newPid -ErrorAction SilentlyContinue
         if ($alive) { Write-Ok "Rex 原版英文客户端已重启 (PID: $newPid)。" }
     }
-    $serversAfter = @(Get-RunningRexServers)
+    $serversAfter = @(Get-RunningRexServers $rex.Exe)
     if ($serversBefore.Count -gt 0) {
         Write-Ok "服务端核验：PID $($serversAfter -join ', ')（与操作前一致，未中断任何会话）。"
     }
@@ -419,13 +447,13 @@ if ($sig.Status -ne 'Valid') {
     if ($RestoreClean) {
         if ($cleanBackup) {
             $needRestore = $true
-            Write-Warn "检测到当前 rex.exe 未签名，将先恢复官方签名原版：$(Split-Path -Leaf $cleanBackup)"
+            Write-Warn "检测到当前 $clientLeaf 未签名，将先恢复官方签名原版：$(Split-Path -Leaf $cleanBackup)"
         } else {
             Write-Err '指定了 -RestoreClean，但同目录未找到带 Superlogical 有效签名的原版备份。'
             exit 1
         }
     } else {
-        Write-Warn '注意：当前 rex.exe 没有官方数字签名（可能是此前静态修改过的版本）。'
+        Write-Warn "注意：当前 $clientLeaf 没有官方数字签名（可能是此前静态修改过的版本）。"
         if ($cleanBackup) {
             Write-Warn "  发现官方签名原版备份：$(Split-Path -Leaf $cleanBackup)，建议追加 -RestoreClean 恢复原版以实现真正零侵入。"
         }
@@ -436,21 +464,21 @@ $savedArgs = @(Stop-RexClientOnly -ExePath $rex.Exe -TargetDll $targetDll)
 
 if ($needRestore -and $cleanBackup) {
     $curHash = (Get-FileHash -LiteralPath $rex.Exe -Algorithm SHA256).Hash
-    $dupExists = Get-ChildItem -LiteralPath $rex.Dir -Filter 'rex.exe.*' -File -ErrorAction SilentlyContinue |
+    $dupExists = Get-ChildItem -LiteralPath $rex.Dir -Filter "$clientLeaf.*" -File -ErrorAction SilentlyContinue |
         Where-Object { $_.FullName -ine $rex.Exe -and (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash -eq $curHash } |
         Select-Object -First 1
     if ($dupExists) {
-        Write-Step "旧版无签名 rex.exe 已与同目录 $($dupExists.Name) 完全一致，跳过重复备份。"
+        Write-Step "旧版无签名 $clientLeaf 已与同目录 $($dupExists.Name) 完全一致，跳过重复备份。"
     } else {
         $oldBackup = "$($rex.Exe).old-zh"
         if (-not (Test-Path -LiteralPath $oldBackup)) {
             Copy-Item -LiteralPath $rex.Exe -Destination $oldBackup -Force
-            Write-Step "已将旧版无签名 rex.exe 备份为：$(Split-Path -Leaf $oldBackup)"
+            Write-Step "已将旧版无签名 $clientLeaf 备份为：$(Split-Path -Leaf $oldBackup)"
         }
     }
     Copy-Item -LiteralPath $cleanBackup -Destination $rex.Exe -Force
     $newSig = Get-AuthenticodeSignature -LiteralPath $rex.Exe
-    Write-Ok "已恢复官方原版 rex.exe（签名状态：$($newSig.Status)）。"
+    Write-Ok "已恢复官方原版 $clientLeaf（签名状态：$($newSig.Status)）。"
 }
 
 $tmpDll = "$targetDll.new"
@@ -459,7 +487,7 @@ Move-Item -LiteralPath $tmpDll -Destination $targetDll -Force
 $srcHash = (Get-FileHash -LiteralPath $SourceDll -Algorithm SHA256).Hash
 $dstHash = (Get-FileHash -LiteralPath $targetDll -Algorithm SHA256).Hash
 if ($srcHash -ne $dstHash) { throw 'DWrite.dll 校验和不匹配！' }
-Write-Ok "已部署零侵入汉化代理插件：$targetDll（rex.exe 本体未改动 1 字节）"
+Write-Ok "已部署零侵入汉化代理插件：$targetDll（$clientLeaf 本体未改动 1 字节）"
 
 if (-not $NoRestart) {
     $newPid = Start-RexClient -ExePath $rex.Exe -SavedArgs $savedArgs -ServerAlive ($serversBefore.Count -gt 0) -EnableAudit ([bool]$Audit)
@@ -495,11 +523,11 @@ if (-not $NoRestart) {
     }
 }
 
-$serversAfter = @(Get-RunningRexServers)
+$serversAfter = @(Get-RunningRexServers $rex.Exe)
 if ($serversBefore.Count -gt 0) {
     $same = (($serversBefore | Sort-Object) -join ',') -eq (($serversAfter | Sort-Object) -join ',')
     if ($same) {
-        Write-Ok "服务端核验通过：rex-server PID $($serversAfter -join ', ') 完全未变，所有终端会话零中断。"
+        Write-Ok "服务端核验通过：PID $($serversAfter -join ', ') 完全未变，所有终端会话零中断。"
     } else {
         Write-Warn "服务端 PID 变化：操作前 [$($serversBefore -join ', ')] -> 操作后 [$($serversAfter -join ', ')]"
     }

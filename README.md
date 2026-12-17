@@ -1,6 +1,6 @@
 # rex-zh
 
-[Rex](https://rex.superlogical.com/) Windows 客户端简体中文汉化插件。通过代理 `DWrite.dll` 在运行期汉化界面，不修改 `rex.exe` 原文件，也不重启 `rex-server.exe` 服务端。
+[Rex](https://rex.superlogical.com/) Windows 客户端简体中文汉化插件。通过代理 `DWrite.dll` 在运行期汉化界面，不修改客户端原文件（官方 `rexapp.exe`，0.1.1-preview.54 之前为 `rex.exe`），也不重启服务端（官方 `rex.exe`，旧版为 `rex-server.exe`）。
 
 ## 使用
 
