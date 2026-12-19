@@ -20,6 +20,47 @@ inline bool IsAsciiDigit(unsigned char c) noexcept {
     return c >= '0' && c <= '9';
 }
 
+// Rex drops the tail of a run that has no break and is wider than the line
+// (draw__fancy_layout_wrapped). A directory hash is one such run. Insert a hard
+// break only once a line exceeds the dialog, preferring the previous '\' or '/'.
+std::string BreakLongPath(std::string_view cap) {
+    constexpr size_t kMax = 52;
+    size_t run = 0;
+    bool needs = false;
+    for (unsigned char c : cap) {
+        if (c == ' ' || c == '\t' || c == '\n' || c == '\r') run = 0;
+        else if (++run > kMax) { needs = true; break; }
+    }
+    if (!needs) return std::string(cap);
+    if (cap.find('\\') == std::string_view::npos && cap.find('/') == std::string_view::npos) {
+        return std::string(cap);
+    }
+    std::string out;
+    out.reserve(cap.size() + 8);
+    size_t line = 0;
+    size_t last_sep = std::string::npos;
+    for (size_t i = 0; i < cap.size(); ++i) {
+        const char c = cap[i];
+        out.push_back(c);
+        if (c == ' ' || c == '\t' || c == '\n' || c == '\r') {
+            line = 0;
+            last_sep = std::string::npos;
+            continue;
+        }
+        if (c == '\\' || c == '/') last_sep = out.size();
+        if (++line < kMax || i + 1 == cap.size()) continue;
+        if (last_sep != std::string::npos && last_sep < out.size()) {
+            out.insert(last_sep, 1, '\n');
+            line = out.size() - last_sep - 1;
+            last_sep = std::string::npos;
+        } else {
+            out.push_back('\n');
+            line = 0;
+        }
+    }
+    return out;
+}
+
 inline bool IsNumericCapture(std::string_view sv) noexcept {
     if (sv.empty() || sv.size() > 24) return false;
     bool has_digit = false;
@@ -489,7 +530,7 @@ std::string Translator::TransformCapture(std::string_view cap) const {
             }
         }
     }
-    return std::string(cap);
+    return BreakLongPath(cap);
 }
 
 bool Translator::TryPattern(std::string_view sv, std::string& out) const {
